@@ -1,39 +1,88 @@
+
 # Sailfish  User Manual - Exactpro
 
 ## Version Control
 
-Version: 1.0
+Version: 2.0
 
-Release date: 6/7/2019
+Release date: 6/14/2019
 
-Pages: 16
+Pages: 18
 
 ## Contents:
 
-[Contents:  2](#_Toc8830161)
+[1  Introduction 3](#_Toc8892608)
 
-[1  Introduction. 3](#_Toc8830162)
+[2  Prerequisites for Installation 4](#_Toc8892609)
 
-[2 Sailfish Web UI  4](#_Toc8830163)
+[2.1  Operating System 4](#_Toc8892612)
 
-[2.1  Environment Page. 4](#_Toc8830166)
+[2.2  Software Requirements 4](#_Toc8892613)
 
-[2.2  Test Script Page. 7](#_Toc8830167)
+[2.3  Hardware Requirements 4](#_Toc8892614)
 
-[2.3  Messages Page. 9](#_Toc8830168)
+[2.4  Browser Requirements 4](#_Toc8892615)
 
-[3 Test run results. 14](#_Toc8830169)
+[3 Sailfish Web UI  5](#_Toc8892616)
 
-[4 Test failures investigation. 15](#_Toc8830170)
+[3.1  Environment Page 5](#_Toc8892618)
+
+[3.2  Test Script Page 8](#_Toc8892619)
+
+[3.3  Messages Page 10](#_Toc8892620)
+
+[3.4  Download Page 14](#_Toc8892621)
+
+[4 Test run results 16](#_Toc8892622)
+
+[5 Test failures investigation 17](#_Toc8892623)
 
 ## 1 Introduction
 Sailfish is a test automation tool for testing bi-directional message flows in distributed trading platforms and market data delivery systems. The tool interacts with system under test via client-facing and internal protocols, including REST API. The purpose of Sailfish is to minimize manual intervention required to execute test suites. In its more sophisticated deployments, Sailfish makes it possible to achieve fully autonomous ordered test execution that does not require ongoing operator monitoring.
 
 Sailfish has a modular structure, whereby a shared framework is used in conjunction with specialized plug-ins. Separate plug-ins are used for each project and include necessary protocol services, such as industry-standard protocols (e.g. FIX) and proprietary protocols.
 
-## 2 Sailfish Web UI
+## 2 Prerequisites for Installation
 
-### 2.1 Environment Page
+Sailfish is a cross-platform application. This section provides information regarding the recommended configuration of the system to install Sailfish.
+
+### 2.1 Operating System
+
+The prerequisites for installation are as follows:
+
+1. Windows 32 bit (XP or higher) / Suse Linux (Enterprise Server 11 or higher);
+
+2. User account with admin privileges.
+
+### 2.2 Software Requirements
+
+1. JDK 1.8u201 or higher
+
+2. Tomcat 9.0.17 or higher (you can download tar.gz distributive from [tomcat.apache.org](https://tomcat.apache.org/download-90.cgi))
+
+3. Supported DBMS
+
+ - MySQL server 5.5 or higher (exclude 7 or higher);
+ - Postgresql 9.1 or higher;
+ - Any DBMS with supporting JDBC driver and Hibernate Dialect.
+
+### 2.3 Hardware Requirements
+
+The hardware requirements for successful installation are as follows:
+
+1. Dual core processor 2.5 GHz (Intel, AMD);
+
+2. 4GB RAM (recommended);
+
+3. 10 GB HDD.
+
+### 2.4 Browser Requirements
+
+Google Chrome 65.0.3325.181 or higher.
+
+## 3 Sailfish Web UI
+
+### 3.1 Environment Page
 
 The “Environment” tab in Sailfish, allows the user to manage the services and their parameters. “Services” in Sailfish  are used for configuring settings for specific connections.
 
@@ -42,7 +91,7 @@ If there is a need to verify the same business scenario on another system – it
 
 A new service can be added by pressing the “Add” button:
 
-![](https://lh3.googleusercontent.com/ZVhCS-dzryfrEcjfhzUJQuIuxW3UY-LTF1rm1AAl0w-CajcEkLKSf1-dZlcFd8LH10YrArk5S3IW)
+<img src="https://lh3.googleusercontent.com/ZVhCS-dzryfrEcjfhzUJQuIuxW3UY-LTF1rm1AAl0w-CajcEkLKSf1-dZlcFd8LH10YrArk5S3IW" width="300" height="150" />
 
 Service parameters also need to be specified. There are Required and Optional parameters. The Required parameters will be taken by Sailfish as key values.
 
@@ -66,7 +115,7 @@ If it is started successfully, you will see the “Started” status.
 If the connection configuration is incorrect, the status will be ERROR.  
 If a connection can't be established at the current time, the status will be WARNING.
 
-### 2.2 Test Script Page
+### 3.2 Test Script Page
 ![](https://lh3.googleusercontent.com/gHSXeR8ZNEZMEJ53-_vN2-yrephK3zeqk82A8uP3-LO7KqZJGRqD1nNJIEFE6tn6oAY8cFECzQzM)
 
 The Test Scripts tab allows the user to perform the following:
@@ -92,7 +141,7 @@ The Test Scripts tab allows the user to perform the following:
 -   View the list of matrices that have been run or enqueued for execution;
 -   For matrices that have been executed, you are able to view an executed test case report. The report contains step-by-step information about the outcome of each test case and each sent and received message.
 
-### 2.3 Messages Page
+### 3.3 Messages Page
 ![](https://lh3.googleusercontent.com/9JHeiq0fCiS0MEwCy8A3nv21wqWqrEy_LelTG32mgM89RXzgMfijGgVSdyg14ffiIrXwIGRmgWvT)
 
 The Messages tab allows the user to interact with the “Messages” table in the Sailfish database. The table is used for storing messages from all services. The working area of the page is divided into the following sections:
@@ -100,9 +149,10 @@ The Messages tab allows the user to interact with the “Messages” table in th
  - The “Wizard” and “Query” fields are used to create HQL (Hibernate Query Language) queries (more information regarding HQL is available here: [http://docs.jboss.org/hibernate/orm/3.3/reference/en/html/queryhql.html](http://docs.jboss.org/hibernate/orm/3.3/reference/en/html/queryhql.html));
  - The “Limit” field is used to set the user’s query limit;
  - The “Columns” field (when clicked) provides a drop-down list with fields available for showing in UI;
-![](https://lh3.googleusercontent.com/bzBO-_CjdlNGdNJ9rZZjb-w0VavUCOVGW8-jTI4CR5yrAMMYYxqIAYTxUPoMIm0oqrzTEDfg9ZIE)
- 
+<img src="https://lh3.googleusercontent.com/sk0Ghyh_x63jOH6M7cgg8PID0R6t92CsqxuQIH4zcOywFMBR8WdrPz7BapLU1H-tWS9cZNHWhvbg" width="100" height="200"/>
+
  - The ‘Show/Hide raw messages’ button to the left of each message opens a raw message in Hex and a human-readable format.
+
 ![](https://lh3.googleusercontent.com/2VzEjM8VFKlrt0QwQ6UCa5EIJWq7FB7khL7YfbHZQCcxASR_ryUsZSliFpUmPCsVTJvKGjWOMDnC)
 
 In order to create HQL queries using “Wizard”, the user should follow the steps below.
@@ -113,6 +163,7 @@ In order to create HQL queries using “Wizard”, the user should follow the st
 
 2. Pick one of the two options available: “Add rule” and “Add Group”. “Add rule” allows adding expressions which are executed side by side. “Add Group” allows adding expressions which are executed in a pre-assigned order. Also, two operations can be used: “OR” and “AND”. To create a query, select the required options Add rule or/and Add Group in the upper right corner of the window and operations OR/AND in the upper left corner of the window (a single operation for all rules and a particular operation for every group).
 3. Select a field in the table from the first drop-down list for every rule and group:
+
 ![](https://lh3.googleusercontent.com/MCHppxhdTgznTvD6FB_Doqi_0dOASpoaeB32uvXoGpw102tMcL8GIcPu04cA_AvqQUi7bzh0vztm)
 
 Where:
@@ -125,9 +176,13 @@ Where:
  - RawMessage – a raw message in hex;
 
 4. Select operators from the second drop-down list for every rule and group:
+
 ![](https://lh3.googleusercontent.com/2Y6keHaiynMS9klM7Zrgq-z5AivQzBZennlpqnl3l6MddRg3Ofl4puaDw3TVQV0OyLKNHvv400nY)
+
 5. Enter a value (if required) into the last field for every rule and group;
+
 ![](https://lh3.googleusercontent.com/GaJj2H4j5Wkv-7SeW8_srbNCfmLNDK7zGuTGIxpiaX_nxGYwui-fDrzEupWxDX0teoMFTI8wqEUu)
+
 6. Press the “Retrieve” button. The created query gets included into the “Query” field, and the messages in the table are sorted accordingly.
 
 Example: It’s required to filter messages by Add Order (**NOTE!:** the message name should be written without spaces as a dictionary or script). The following rule can be used:
@@ -140,7 +195,29 @@ Then, it’s required to filter AddOrder messages from the User1 service. To ach
 
 After “Retrieve” is pressed, the messages are filtered by the following query: msg_name = 'AddOrder' AND from_service = 'User1'.
 
-## 3 Test run results
+### 3.4 Download Page
+
+![enter image description here](https://lh3.googleusercontent.com/QBKfcECNw2mDv4TUcBzy1ZC8ce_8LGsOll67szOybIvTTnbr4vFDWb_IojpqMBe7kq_nuzWV3xeB)
+
+All folders that exist on the local disk  under <Deployed Tomcat<Deployed Tomcat>>/webapps/sfgui/  are listed here and can be accessed from the Sailfish  web GUI. The path to the folder can be specified in the “Path” field.
+
+![enter image description here](https://lh3.googleusercontent.com/aZsCNFdfEONN2KOfQO6yQm2eKCMMgaPGxoa6CswT-s3QgjJNr1vnCt5jHhwHsqO6q4CkiAMuZG-R)
+
+Once the folder is selected, the top panel gets activated.
+
+![enter image description here](https://lh3.googleusercontent.com/6yjPWSEi9w9VkUK7Xo_1RyKvowJzlC74Du0VPfy8T5cpW330U_GvNiBPrzu4OMdPztZYf49c994A)
+
+You can navigate through folders by pressing <img src="https://lh3.googleusercontent.com/zBZFHdvhICwHQL7L62Cuz5pjVKBTLuzwy-1yClICwDlClp-Z_vI6x7ZjOSPpuhNqmaqL689_R227" width="150" height="35"/>  to open the folder and pressing <img src="https://lh3.googleusercontent.com/MOBf5vfNCnTmO0b4kVW0UbbU5V_Dize2kDZujF9InRgisH9eCqMDQsUvVuareB4lZ-G1p192MVkR" width="150" height="35"/> to go to the parent folder.
+
+It is also possible to get the folder size by selecting the folder and pressing “Get folder size”. The size will appear on the right side of the selected folder in the “Size” column.
+
+![](https://lh3.googleusercontent.com/2LLBs9InXgefluGpRwfixBZVYaHmQ_0pIK7UY9mTx2POTI6V__QtRkha-YKlAaMIlp2of1OZZNxx)
+
+You can download the selected folder as .ZIP by pressing <img src="https://lh3.googleusercontent.com/tnUn22ULUeSdJuLDCeGnxTFBH_Ul10HPs7H-Qe-iSq_TZ3Hm8zTy4oWtuZLh1sl28XFtQAbn3Umf" width="40" height="40"/> or download selected file by pressing <img src="https://lh3.googleusercontent.com/WGsG66us2hAZLj6R1zAGs7yaFJgJJNVoA_eZnXItptr2fZgRUzDHAUMbNXzh_Qo5b0-RZSmAiChW" width="40" height="40"/>. To show file content, press <img src="https://lh3.googleusercontent.com/h4yX1pOmzhl66AcHVhogYjRij0h-QTxYNOPRfmiKiLrfXJhMMeBdbcyRHfI9XQaH5pRA46X6it8y" width="40" height="40"/>.
+
+Note: Logs of Sailfish  services can be found in ‘\logs\services\<environment name> path’.
+
+## 4 Test run results
 
 Each Sailfish test script executed either automatically or manually will result in one of the following:
 
@@ -156,7 +233,7 @@ The report can be accessed either from the Sailfish UI ‘Test Scripts’ tab (t
 
 The report can be downloaded as a .zip archive to the hard disk and browsed offline as a standard HTML file.
 
-## 4 Test failures investigation
+## 5 Test failures investigation
 
 The Sailfish Regression Test library usually has the following hierarchy:
 
