@@ -1,41 +1,7 @@
 
+
+
 # Sailfish  User Manual - Exactpro
-
-## Version Control
-
-Version: 2.0
-
-Release date: 6/14/2019
-
-Pages: 18
-
-## Contents:
-
-[1  Introduction 3](#_Toc8892608)
-
-[2  Prerequisites for Installation 4](#_Toc8892609)
-
-[2.1  Operating System 4](#_Toc8892612)
-
-[2.2  Software Requirements 4](#_Toc8892613)
-
-[2.3  Hardware Requirements 4](#_Toc8892614)
-
-[2.4  Browser Requirements 4](#_Toc8892615)
-
-[3 Sailfish Web UI  5](#_Toc8892616)
-
-[3.1  Environment Page 5](#_Toc8892618)
-
-[3.2  Test Script Page 8](#_Toc8892619)
-
-[3.3  Messages Page 10](#_Toc8892620)
-
-[3.4  Download Page 14](#_Toc8892621)
-
-[4 Test run results 16](#_Toc8892622)
-
-[5 Test failures investigation 17](#_Toc8892623)
 
 ## 1 Introduction
 Sailfish is a test automation tool for testing bi-directional message flows in distributed trading platforms and market data delivery systems. The tool interacts with system under test via client-facing and internal protocols, including REST API. The purpose of Sailfish is to minimize manual intervention required to execute test suites. In its more sophisticated deployments, Sailfish makes it possible to achieve fully autonomous ordered test execution that does not require ongoing operator monitoring.
@@ -80,9 +46,107 @@ The hardware requirements for successful installation are as follows:
 
 Google Chrome 65.0.3325.181 or higher.
 
-## 3 Sailfish Web UI
+## 3 Installation
 
-### 3.1 Environment Page
+Before starting the installation of Sailfish on a computer, make sure that it meets the requirements outlined in section 2. Make sure that MySQL/PostgreSQL and Tomcat servers have been deployed.
+
+### 3.1 Installation
+
+#### 3.1.1 Linux
+
+1. Create 2 folders on any disc with a sufficient amount of space: Sailfish/  - it will contain the application itself, and tmp/ – a temporary folder for archives.
+
+2. Download the Tomcat server (apache-tomcat-8.x.xx or higher, e.g.: [http://mirror.linux-ia64.org/apache/tomcat/tomcat-9/v9.0.12/bin/](http://mirror.linux-ia64.org/apache/tomcat/tomcat-9/v9.0.12/bin/) pache-tomcat-9.0.12.tar.gz).
+
+3. Unpack it to the Sailfish folder created in step 1 above.
+
+**NOTE!:** Please note that Apache Tomcat is not a part of the Sailfish installation archive and should be installed separately ([https://tomcat.apache.org/download-90.cgi](https://tomcat.apache.org/download-90.cgi)).
+
+4. Download a set of Sailfish installation files – the core distributive for Sailfish and the required plug-ins. (Alternatively, you can request them from GitHub [https://github.com/Exactpro/sailfish-core](https://github.com/Exactpro/sailfish-core)).
+
+Usually, the archive with the core set of files contains the following: DB, Tomcat, Workspace folders and a file named sfgui.war.
+
+![](https://lh3.googleusercontent.com/q27KzwFXY4-gSx2kGBsi1p2FbMJyuyuEFaHH_8Q_hhxjsSF9pQvHrtsDE3BagPyDZvEPSRVeEJyQ)
+
+5. Unzip the archive with the core set of files to the tmp/ folder created in  step 1 above.
+
+6. Create folder in <<Deployed Tomcat>Deployed Tomcat>/webapps/demogui.
+
+7. Extract the war archive from <<tmp>tmp>/sfgui.war file to the <<Deployed Tomcat>Deployed Tomcat>/webapps/demogui folder.
+
+8. Extract the zipped archive with Sailfish plugins to the <<Deployed Tomcat>Deployed Tomcat>/webapps/demogui folder.
+
+9. The <<tmp>tmp>/DB folder contains different scripts for creating databases. There are ready-made sets of scripts for MySQL and PostgreSQL.
+
+10.  For example, you can choose the create_mysql_db.sh file to define the correct parameters of the database. It may also be required to set up a “superuser” password. You can pass the required options as script arguments (create_mysql_db.sh -superpaassword <<super user name>super user name>).
+
+11.  Save the changes to the create_mysql_db.sh file and launch it to create the DB for Sailfish.
+
+**NOTE!:** This procedure should be performed after each version update of Sailfish before launching the new version of it.
+
+12.  Launch the startup.sh file.
+
+13. Sailfish GUI will be available via the following link in your browser: [http://localhost:8080/demogui](http://localhost:8080/demogui/).
+
+#### 3.1.2 Windows
+
+If you have the Windows operating system - you will need to run .bat batches instead of .sh ones. All other operations should be the same as in section 3.1.1.
+
+### 3.2 Sailfish update
+
+1. Shut down Sailfish by launching shutdown.bat/sh.
+
+2. Create a back-up folder in Sailfish/.
+
+3. Back up the files from <<Deployed Tomcat>Deployed Tomcat>/webapps/demogui folder to the back-up folder (this allows using the current build if a new build has issues).
+
+4. Download the sfgui.war archive installation file (Alternatively, you can request it from GitHub [https://github.com/Exactpro/sailfish-core](https://github.com/Exactpro/sailfish-core)).
+
+5. Extract the sfgui.war archive file to the <Deployed Tomcat<Deployed Tomcat>>/webapps/demogui folder replacing the earlier files.
+
+6. Start Sailfish by launching startup.bat/sh.
+
+7. Sailfish GUI will be available via the following link in your browser: [http://localhost:8080/demogui/](http://localhost:8080/sfgui/).
+
+### 3.3 Several Sailfish WEB UIs under one Tomcat
+
+#### 3.3.1 Linux
+
+It’s required to configure a separate demogui folder in the Sailfish/apache-tomcat-8.5.33/webapps folder and configure separate DBs for each Sailfish.
+
+1. To create a new DB, the create_mysql_db.sh file can be used (see section 3.1. point 8). Update the .sh file with the new DB name (e.g. sailfish2) and execute the .sh file:
+
+![](https://lh3.googleusercontent.com/Bp53PN-BbK1dhwS0Aj5c15i1nvS9SZUGtaxEARuRfQiz3DzEyiYiv6a4XUSMa5geq7638PIuexED)
+
+2. Navigate to the Sailfish/apache-tomcat-8.5.33/webapps folder.
+
+3. Copy the /demogui folder and rename it, e.g. demogui2.
+
+<img src="https://lh3.googleusercontent.com/iyi74HshtzkySbkkZLva3vKCNlPgSNvN4PHOUO9W9_XQqH0VqkGH5lgZ4Iq8g0ZDOGor3nA3LCBK" width="150" height="160" />
+
+4. Navigate to the demoqui2/cfg  folder and update the hibernate.cfg.xml file as follows:
+
+update the ‘hibernate.connection.url’ section with the corresponding new DB name:
+
+<img src="https://lh3.googleusercontent.com/QtNuhKU3mYl_In2J1blcja5UGQe4e4h-LUOHzottwFchGYWHD9fELPw3uAdQxPLfcDP36SngkfYT" width="660" />
+
+5. Navigate to the Sailfish/apache-tomcat-x.x.xx/bin/ directory and launch the startup.sh file.
+
+6. Both Sailfish UIs (demogui and demogui2) will be available in your browser:
+
+demogui - on  [http://localhost:8080/demogui/](http://localhost:8080/sfgui/)
+
+demogui2 - on  [http://localhost:8080/demogui2/](http://localhost:8080/sfgui2/)
+
+**NOTE!:**  A restart of Tomcat triggers a restart of all Sailfish applications.
+
+#### 3.3.2 Windows
+
+If you have the Windows operating system - you will need to run .bat batches instead of .sh ones. All other operations should be the same as in section 3.3.1.
+
+## 4 Sailfish Web UI
+
+### 4.1 Environment Page
 
 The “Environment” tab in Sailfish, allows the user to manage the services and their parameters. “Services” in Sailfish  are used for configuring settings for specific connections.
 
@@ -115,7 +179,7 @@ If it is started successfully, you will see the “Started” status.
 If the connection configuration is incorrect, the status will be ERROR.  
 If a connection can't be established at the current time, the status will be WARNING.
 
-### 3.2 Test Script Page
+### 4.2 Test Script Page
 ![](https://lh3.googleusercontent.com/gHSXeR8ZNEZMEJ53-_vN2-yrephK3zeqk82A8uP3-LO7KqZJGRqD1nNJIEFE6tn6oAY8cFECzQzM)
 
 The Test Scripts tab allows the user to perform the following:
@@ -141,7 +205,7 @@ The Test Scripts tab allows the user to perform the following:
 -   View the list of matrices that have been run or enqueued for execution;
 -   For matrices that have been executed, you are able to view an executed test case report. The report contains step-by-step information about the outcome of each test case and each sent and received message.
 
-### 3.3 Messages Page
+### 4.3 Messages Page
 ![](https://lh3.googleusercontent.com/9JHeiq0fCiS0MEwCy8A3nv21wqWqrEy_LelTG32mgM89RXzgMfijGgVSdyg14ffiIrXwIGRmgWvT)
 
 The Messages tab allows the user to interact with the “Messages” table in the Sailfish database. The table is used for storing messages from all services. The working area of the page is divided into the following sections:
@@ -195,7 +259,7 @@ Then, it’s required to filter AddOrder messages from the User1 service. To ach
 
 After “Retrieve” is pressed, the messages are filtered by the following query: msg_name = 'AddOrder' AND from_service = 'User1'.
 
-### 3.4 Download Page
+### 4.4 Download Page
 
 ![enter image description here](https://lh3.googleusercontent.com/QBKfcECNw2mDv4TUcBzy1ZC8ce_8LGsOll67szOybIvTTnbr4vFDWb_IojpqMBe7kq_nuzWV3xeB)
 
@@ -217,7 +281,7 @@ You can download the selected folder as .ZIP by pressing <img src="https://lh3.g
 
 Note: Logs of Sailfish  services can be found in ‘\logs\services\<environment name> path’.
 
-## 4 Test run results
+## 5 Test run results
 
 Each Sailfish test script executed either automatically or manually will result in one of the following:
 
@@ -233,7 +297,7 @@ The report can be accessed either from the Sailfish UI ‘Test Scripts’ tab (t
 
 The report can be downloaded as a .zip archive to the hard disk and browsed offline as a standard HTML file.
 
-## 5 Test failures investigation
+## 6 Test failures investigation
 
 The Sailfish Regression Test library usually has the following hierarchy:
 
