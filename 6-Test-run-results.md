@@ -1,4 +1,4 @@
-## 7 Test run results
+## 6 Test run results
 
 Each Sailfish test script executed either automatically or manually will result in one of the following:
 
