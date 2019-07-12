@@ -16,9 +16,9 @@
 
 3.1	Installation	
 
-3.1.1. Linux	
+3.1.1 Linux	
 
-3.1.2. Windows	
+3.1.2 Windows	
 
 3.2	Sailfish update	
 
@@ -30,27 +30,33 @@
 
 4 Sailfish Web UI	
 
-4.1. Environment Page	
+4.1 Environment Page	
 
-4.2. Test Script Page	
+4.2 Test Script Page	
 
-4.3. Messages Page	
+4.3 Messages Page	
 
-4.4. Download Page	
+4.4 Download Page	
 
 5 Sailfish Test Scripts basics	
 
-5.1. Test Actions	
+5.1 Test Actions	
 
-5.1.1. ‘Send’ action	
+5.1.1 ‘Send’ action	
 
-5.1.2. ‘Receive’ action	
+5.1.2 ‘Receive’ action	
 
-5.1.3. ‘Retrieve’ action	
+5.1.3 ‘Retrieve’ action	
 
-5.1.4. ‘Count’ action	
+5.1.4 ‘Count’ action	
 
-5.1.5. Other actions	
+5.1.5 Other actions	
+
+5.2 Test Case Structure
+
+5.3 Test Case Syntax
+
+5.4 Test Case Formulae
 
 6 Test run results	
 
