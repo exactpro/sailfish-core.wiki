@@ -36,7 +36,15 @@
 
 4.3 Messages Page	
 
-4.4 Download Page	
+4.4 Download Page
+
+4.5 Dictionaries Page	
+
+4.5.1 Dictionary Creation Using Sailfish GUI
+
+4.5.2 Dictionary validation	
+
+4.5.3 Dictionary update
 
 5 Sailfish Test Scripts basics	
 
