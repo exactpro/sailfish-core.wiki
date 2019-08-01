@@ -1,6 +1,6 @@
-## 4 Sailfish Web UI
+## 5 Sailfish Web UI
 
-### 4.1 Environment Page
+### 5.1 Environment Page
 
 The “Environment” tab in Sailfish, allows the user to manage the services and their parameters. “Services” in Sailfish  are used for configuring settings for specific connections.
 
@@ -34,7 +34,7 @@ If it is started successfully, you will see the “Started” status.
 If the connection configuration is incorrect, the status will be ERROR.  
 If a connection can't be established at the current time, the status will be WARNING.
 
-### 4.2 Test Script Page
+### 5.2 Test Script Page
 ![](https://lh3.googleusercontent.com/gHSXeR8ZNEZMEJ53-_vN2-yrephK3zeqk82A8uP3-LO7KqZJGRqD1nNJIEFE6tn6oAY8cFECzQzM)
 
 The Test Scripts tab allows the user to perform the following:
@@ -60,7 +60,7 @@ The Test Scripts tab allows the user to perform the following:
 -   View the list of matrices that have been run or enqueued for execution;
 -   For matrices that have been executed, you are able to view an executed test case report. The report contains step-by-step information about the outcome of each test case and each sent and received message.
 
-### 4.3 Messages Page
+### 5.3 Messages Page
 ![](https://lh3.googleusercontent.com/9JHeiq0fCiS0MEwCy8A3nv21wqWqrEy_LelTG32mgM89RXzgMfijGgVSdyg14ffiIrXwIGRmgWvT)
 
 The Messages tab allows the user to interact with the “Messages” table in the Sailfish database. The table is used for storing messages from all services. The working area of the page is divided into the following sections:
@@ -114,7 +114,7 @@ Then, it’s required to filter AddOrder messages from the User1 service. To ach
 
 After “Retrieve” is pressed, the messages are filtered by the following query: msg_name = 'AddOrder' AND from_service = 'User1'.
 
-### 4.4 Download Page
+### 5.4 Download Page
 
 ![enter image description here](https://lh3.googleusercontent.com/QBKfcECNw2mDv4TUcBzy1ZC8ce_8LGsOll67szOybIvTTnbr4vFDWb_IojpqMBe7kq_nuzWV3xeB)
 
@@ -136,7 +136,7 @@ You can download the selected folder as .ZIP by pressing <img src="https://lh3.g
 
 Note: Logs of Sailfish  services can be found in ‘\logs\services\<environment name> path’.
 
-### 4.5 Dictionaries Page
+### 5.5 Dictionaries Page
 
 The Sailfish ‘Dictionaries’ web page allows updating and changing the interface dictionaries for Sailfish services via the web GUI if there are changes in the interfaces (due to a new release or a bug fix).
 
@@ -152,7 +152,7 @@ Then, the user can update, add or delete them. After that, you can select the me
 
 The user can update messages as well. A new dictionary can be created using one of the two ways described below.
 
-#### 4.5.1 Dictionary Creation Using Sailfish GUI
+#### 5.5.1 Dictionary Creation Using Sailfish GUI
 
 1. Close the dictionary if any existing one is already loaded by clicking on ![](https://lh3.googleusercontent.com/ifohJQSqQXg8iVLof6gFJdRpkomP_yR5aZILMS5t5yihWDeK67sNbxhFHLLj4s0hUU-3SyDn0Jpw) in the top right corner.
 
@@ -265,7 +265,7 @@ c) Then, add all required attributes to the field as described above.
 
 The new dictionary will be available right after it has been created. If a user is updating the existing one, it is enough to clean the cache by pressing <img src="https://lh3.googleusercontent.com/evpI4SjAfRge36ywiZk4_eETOYICH09G5xiu1ELaDCKq4jlfBFZthToJQZr2WPDSvr104fKbXKE5" width="100" height="40"/> in the same browser tab where the dictionary editor is opened to ensure the dictionary works properly.
 
-#### 4.5.2 Dictionary validation
+#### 5.5.2 Dictionary validation
 
 To validate the dictionary to make sure it matches the service that the dictionary is used for, do the following:
 
@@ -277,7 +277,7 @@ To validate the dictionary to make sure it matches the service that the dictiona
 
 3. All elements with errors will be highlighted in red. A message with the explanation will be shown if you hover over an element.
 
-#### 4.5.3 Dictionary update
+#### 5.5.3 Dictionary update
 
 To update a dictionary, do the following:
 
