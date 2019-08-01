@@ -1,4 +1,4 @@
-## 7 Test failures investigation
+## 8 Test failures investigation
 
 The Sailfish Regression Test library usually has the following hierarchy:
 
