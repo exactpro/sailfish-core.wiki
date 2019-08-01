@@ -1,8 +1,8 @@
-## 5  Sailfish Test Scripts basics
+## 6  Sailfish Test Scripts basics
 
 This chapter provides a brief overview of Sailfish test scripts and basic instructions about their support and update.
 
-### 5.1 Test Actions
+### 6.1 Test Actions
 
 In simple terms, a Sailfish test script is a sequence of actions aimed either at sending a message to the system under test or at listening to the system’s response. Typically, these actions go in pairs: an inbound test message is sent to the system and the corresponding outbound message is expected from the system. In addition to these input-output action pairs, there are auxiliary SF actions aimed at introducing pauses, sleep periods and counts.
 
@@ -21,7 +21,7 @@ Example:
 |Receiving an 'ExecutionReport' server-initiated message to client with status 'Filled'.|receive|ExecutionReport|${sellside_order.Side}|${sellside_order.OrderQty}|${sellside_order.Price}|
 | |test case end| | | | |
 
-### 5.1.1 ‘Send’ action
+### 6.1.1 ‘Send’ action
 
 The ‘Send’ action is used to send an **inbound** test message into the system under test.
 
@@ -29,7 +29,7 @@ The ‘Send’ action is used to send an **inbound** test message into the syste
  - The message will be routed to the server via an interface channel and on behalf of the user according to the selected Sailfish service;
  - The message will contain all fields and values that were selected for this operation.
 
-### 5.1.2 ‘Receive’ action
+### 6.1.2 ‘Receive’ action
 
 The ‘Receive’ action is used to define the parameters of an **outbound** system message so that it could be filtered and found among the others. This is a verification message which can have a Passed or a Failed result. To Pass this action, the outbound system message should comply with all three conditions listed below:
 
@@ -43,18 +43,18 @@ If any one of the above conditions was not met, the ‘Receive’ action will fa
 
 Actually, the ‘Receive’ action defines the parameters of an outbound system message, which is expected as a response to an inbound (‘Send’ action) message.
 
-### 5.1.3 ‘Retrieve’ action
+### 6.1.3 ‘Retrieve’ action
 
 The ‘Retrieve’ action works the same way as the ‘Receive’ action does, except for one difference:
 
  - For the ‘Receive’ action, Sailfish will be searching for a message with predefined parameters in the Sailfish’s memory (RAM storage; which contains only the messages that correspond to the current test case) and the search range will be limited by the action timeout and checkpoint;
  - For the ‘Retrieve’ action, Sailfish will be searching for a message with predefined parameters in the Sailfish’s storage (HDD storage, which contain all the messages received by the service), and the search range is not restricted.
 
-### 5.1.4 ‘Count’ action
+### 6.1.4 ‘Count’ action
 
 The ‘Count’ action works like the ‘Receive’ action, with an extra condition: to Pass the action, the number of received messages should be equal to the parameter that was defined for this verification.
 
-### 5.1.5 Other actions
+### 6.1.5 Other actions
 
 There is a number of auxiliary and service actions that can be used to improve test script usability and performance. The most popular actions are:
 
@@ -79,7 +79,7 @@ A static variable can be set by a constant (e.g. 100 or VALUE) or by reference t
 
 For a complete list of available actions, refer to Sailfish HELP.
 
-### 5.2 Test Case Structure
+### 6.2 Test Case Structure
 
 Every test script consists of one or more test cases.
 
@@ -162,7 +162,7 @@ References can be specified by using the following syntax:
 
 Functions can be specified by using the following syntax: #{function_name}
 
-### 5.3 Test Case Syntax
+### 6.3 Test Case Syntax
 
 Sailfish Test Scripts have flexible syntax with just a few mandatory rules, which are listed below:
 
@@ -184,7 +184,7 @@ Please see the descriptions of Sailfish service fields in the test script Header
  - #message_type – defines the type of message from the dictionary specified in the service;
  - #add_to_report – an optional flag to control the appearance of an action in the report. Valid values: “Y” and “N”, blank value defaults to “Y”.
 
-### 5.4 Test Case Formulae
+### 6.4 Test Case Formulae
 
 Sailfish Test Script formulae may include the following components and their combinations:
 
