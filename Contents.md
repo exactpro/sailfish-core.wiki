@@ -28,45 +28,57 @@
 
 3.3.2 Windows	
 
-4 Sailfish Web UI	
+4 Start Up and Shut Down
 
-4.1 Environment Page	
+4.1 Sailfish Backend Start
 
-4.2 Test Script Page	
+4.2 Sailfish Backend Shutdown
 
-4.3 Messages Page	
+4.3 Sailfish WEB UI
 
-4.4 Download Page
+5 Sailfish Web UI	
 
-4.5 Dictionaries Page	
+5.1 Environment Page	
 
-4.5.1 Dictionary Creation Using Sailfish GUI
+5.2 Test Script Page	
 
-4.5.2 Dictionary validation	
+5.3 Messages Page	
 
-4.5.3 Dictionary update
+5.4 Download Page
 
-5 Sailfish Test Scripts basics	
+5.5 Dictionaries Page	
 
-5.1 Test Actions	
+5.5.1 Dictionary Creation Using Sailfish GUI
 
-5.1.1 ‘Send’ action	
+5.5.2 Dictionary validation	
 
-5.1.2 ‘Receive’ action	
+5.5.3 Dictionary update
 
-5.1.3 ‘Retrieve’ action	
+6 Sailfish Test Scripts basics	
+
+6.1 Test Actions	
+
+6.1.1 ‘Send’ action	
+
+6.1.2 ‘Receive’ action	
+
+6.1.3 ‘Retrieve’ action	
 
 5.1.4 ‘Count’ action	
 
 5.1.5 Other actions	
 
-5.2 Test Case Structure
+6.2 Test Case Structure
 
-5.3 Test Case Syntax
+6.3 Test Case Syntax
 
-5.4 Test Case Formulae
+6.4 Test Case Formulae
 
-6 Test run results	
+7 Common services
 
-7 Test failures investigation	
+7.1 Integration with DBMS
+
+8 Test run results	
+
+9 Test failures investigation	
 
