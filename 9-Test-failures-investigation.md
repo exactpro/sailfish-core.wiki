@@ -1,4 +1,4 @@
-## 8 Test failures investigation
+## 9 Test failures investigation
 
 The Sailfish Regression Test library usually has the following hierarchy:
 
@@ -47,6 +47,12 @@ Left click on a row with a Test Action name. A detailed report will open with in
 4.  Tables with parameters of Similar messages with Expected and Actual values for each parameter (Highlighted with red if there is a discrepancy).
 
 ![](https://lh3.googleusercontent.com/iuClVyswGf8YHOi8gea4-TbRw2hqtCkPY8rmnMl0ZLykeo9RrRCtPqkSV60uA6BX0iE6pn3nwEfm)
+
+For the failed receive action the Comparison table with Expected and Actual values will be displayed as below.
+![](https://lh3.googleusercontent.com/JKhAdGatymP6cVlqXN0RlgPJy9T4TNYXQBpGRbLH9h7xZm5u-kkrBnS0a7h403_HsFjPzwmIIKji)
+
+
+
 
 
 
