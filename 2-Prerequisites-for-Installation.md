@@ -8,8 +8,6 @@ The prerequisites for installation are as follows:
 
 1. Windows 32 bit (XP or higher) / Suse Linux (Enterprise Server 11 or higher);
 
-2. User account with admin privileges.
-
 ### 2.2 Software Requirements
 
 1. JDK 1.8u201 or higher
@@ -18,7 +16,7 @@ The prerequisites for installation are as follows:
 
 3. Supported DBMS
 
- - MySQL server 5.5 or higher (exclude 7 or higher);
+ - MySQL server 5.5 or higher (excluding 8.0 or higher);
  - Postgresql 9.1 or higher;
  - Any DBMS with supporting JDBC driver and Hibernate Dialect.
 
