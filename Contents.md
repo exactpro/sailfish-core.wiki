@@ -54,6 +54,34 @@
 
 5.5.3 Dictionary update
 
+5.6 Help Page	
+
+5.7 Configuration Page	
+
+5.7.1 Update Version
+
+5.7.2 Database
+
+5.7.3 Logging
+
+5.7.4 Workspace
+
+5.7.5 User Events
+
+5.7.6 Statistics DB
+
+5.7.7 Flight Recorder
+
+5.7.8 NetDumper
+
+5.7.9 Machine Learning
+
+5.7.10 Email Notification
+
+5.7.11 Cleanup
+
+5.7.12 Big Button
+
 6 Sailfish Test Scripts basics	
 
 6.1 Test Actions	
