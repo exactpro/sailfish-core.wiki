@@ -305,3 +305,325 @@ d) To add a new message/field, click on “Add message/field” and refer to the
 3. When the above is done, click on the “Save” button.
 
 4. Clean the cache on the browser tab where the dictionary editor is opened to ensure the dictionary works properly.
+
+### 5.6 Help Page
+![](https://lh3.googleusercontent.com/jWeTF9jupECV6JW8TdAVCTVbYCq8b9gvS9c3i3pus_r5RDesaL9Y3wwmszvq6ubcJ-c2R9Fha-Vz)
+
+The search form with searching options and plugins installed is displayed in the left part of the window. Each plugin contains the following units:
+
+ - Actions – the available actions with their description;
+ - Dictionaries – the available dictionaries with their structure description;
+ - Services – a list of services available in the plugins, organized by name;
+ - Languages – the supported matrix languages;
+ - Matrix providers – the implemented methods of loading matrices to Sailfish.
+
+![](https://lh3.googleusercontent.com/Oks3n8uUwt4jl0sGH9kfTAAnrILmlL5OuFB4HJbCHbFSzMpXYxpkGyMA0wyqabU_X_0gqMPwNp5N)
+
+You can find help on the Actions, the group types of which are listed below:
+
+![](https://lh3.googleusercontent.com/tO_I9brd3luC4Xmq3Hgz4uZ6BINjV1qNlrIqQdCJbe0aabWBbweQvYt3GYJGsdcFGey3gl2djEL7)
+
+ - Common Actions – a set of basic actions for performing simple tasks;
+ - Fake Actions – actions that emulate receiving fake messages; these actions are used in automated testing;
+ - Service Actions – actions dedicated to operations with the service;
+ - Test Actions – actions dedicated to interaction of the Sailfish service with a remote system.
+
+By pressing each of the Actions, you will see the method information and other details in the right part of the window.
+
+![](https://lh3.googleusercontent.com/nR2RFqljKzs7OWoP4X9pFMMNpVMQGu1wqYH33ZqVEdcvzqJwX9ZPRBUQ_npdlqfg6rztEM2ZkyC9)
+
+On the Sailfish Help page you can also find tips on how to use Date, Math and other Utils.
+
+![](https://lh3.googleusercontent.com/mkLjteR5fRMNIUde4DR5GNi4EnYYKMyxQL9hlj4bbCB3O3nVVVTopwavfEiommRwCqWnQCHc82aB)
+
+The implemented dictionaries are listed as follows:
+
+![](https://lh3.googleusercontent.com/yAm2kUDZcmM_j-t_tvoAnRAhsvSYyzfajkT3jPZKlepcDrshzaO5qwLad-lmENQmpQ8fzuzeQbX8)
+
+By selecting the dictionary and the message, it is possible to see Help on each of the fields.
+
+Example of Help on a MessageType Field:
+
+![](https://lh3.googleusercontent.com/OU5LKHIiFzycnDZDuGZSefUJae8pl_ETHAZQ9ZR3Kum0xpgBnYSz93zLrwBLSCS1VxuCGfpBJwfs)
+
+Clicking on a particular field gives the option to Copy to clipboard by clicking on <img src="https://lh3.googleusercontent.com/KqfYjPNKtQ85zKzGEVNLCC8_TA_ckE8tQSfVHe1sdBKfXyASV3ufQr_1-m5Qkns6KuLQM60Wpguk" width="200" height="73"/> and the option to Set custom header by clicking on <img src="https://lh3.googleusercontent.com/PAwSblNyUD41LEHbEvtHciqnNDSPxatBdWdlwuzMe79tBcWM0d7P4-aM3nWePOAcIMdbWKrCez3A" width="180" height="75"/> in the top right part of the window.
+
+Alternatively, you can type the name of the action/message in the <img src="https://lh3.googleusercontent.com/oTdWRq1GxBrH4Fc9KL6_jPoV4Nv0T_SvzgsDCX3lVfVz2iwm9H2Jj_pp-de9h6XhrPp7lrHHe8zt" width="425" height="55"/> field in the top left part of the window to get a help window on it.
+
+By clicking on <img src="https://lh3.googleusercontent.com/qbgrlhkPaQVjvOAAVLkrCwmayGXplwHrMK1I1jVwe3ECqXSb8H38K05efApDuUW4EXkXA8PapxNL" width="30" height="30"/> you can choose the search parameters.
+
+<img src="https://lh3.googleusercontent.com/Hdyq3nMywl6pHc82JBvNgnDvHHjMdE14SPJvvjAgmEzjiCjL878hYNeckrJy0bfFVcCzHLdbc1Yk" width="430" height="156"/>
+
+Example:
+
+![](https://lh3.googleusercontent.com/plGAJfAZnrlym2FW3jdiwkMPg-_yyX6imHggJmvzDtYOE90ewl8VWy493CFAkYfBUU4DuvP3dY7o)
+
+The list of implemented Services can be found in the left part of the Plugins window as well. By clicking on each of them, you can see the Service information.
+
+<img src="https://lh3.googleusercontent.com/CsNkR3uRsCysOpaYWVu022MUesvPaThAZWJOxmCed1jFucK0U3tYsxpymOeKiwwqz-TUV0T5ihsg" width="210" height="180"/> 
+
+There is also Help on Languages and Matrix providers.
+
+<img src="https://lh3.googleusercontent.com/Ff6PgvbXMoUH82Cc4l6uCy-fgSLwrGg1soJQk0bsIwugEa_OT7IapRDMJss268IGnwAmVQusZrvy" width="178" height="100"/> 
+
+### 5.7 Configuration Page
+
+The “Configuration” tab contains the following sections:
+
+ - Update Version – contains the update settings and information about Sailfish components;
+ - Database  – contains Hibernate settings or connection to the Sailfish database;
+ - Logging – to configure logging. The “Clean” button will erase all messages and service events from the database;
+ - Workspace – to configure workspaces;
+ - User Events – contains information about user events/messages;
+ - Statistics DB – to configure the Sailfish  statistics database;
+ - Flight Recorder – to make a profile recording;
+ - NetDumper – to record pickups for network traffic recording;
+ - Machine Learning – to get machine learning data and analyze execution reports;
+ - EMail Notification – to send notifications with execution results to the user’s email;
+ - Cleanup – to perform cleanup of reports, matrices, etc.;
+ - Big Button – helps to run several matrices on different instances of Sailfish, which are connected, and send execution reports to the main one.
+
+#### 5.7.1 Update Version
+
+Navigating to the Configuration Page, first the Update Version tab with the relevant information will appear. Here, the list of Sailfish components can be observed.
+
+![](https://lh3.googleusercontent.com/c1OjfYvMoXliZtzfLQ3o4dC_ZmqZmEYA2bPzdr6MITWh9lv6U9yuiljKCnzXVQEfiwGo3UUtbZOA)
+
+#### 5.7.2 Database
+
+In the Database tab you can find the current status of the Database to which Sailfish is connected, manage the hibernate settings and perform the cleanup of the Database removing all messages and service events.
+
+These settings are used for HDD storage of the db type which is configured on Workspace -> Storage Type.
+
+![](https://lh3.googleusercontent.com/FRg3T6RNghscK5nClLeHio-Yqg2rV9DAUnGDkVTBDZ9DUu12amJJ2mVO3WSrE2lnHFDy0Qwnrn6o)
+
+Note: Only one Database can be connected to Sailfish.
+
+#### 5.7.3 Logging
+
+In the Logging tab, the Log configuration can be changed.
+
+![](https://lh3.googleusercontent.com/-1OCFALmJRazEP3TlF_x3Rq-cngNp-CUaMWSdsqZ-h80tLtavM30mx_dR7IylnDwappzlyYmTOvT)
+
+You can enable individual appenders for services by ticking the corresponding checkbox <img src="https://lh3.googleusercontent.com/Tug4BP1bj_kWOVwKj_5-IQ_60nLKB_hcUwEmhwboUESIZ2Oeu0xXpWBib0iJSIVOP6pL-ZjCgkm9" width="300" height="42"/>.
+
+In the drop-down menu, it is possible to select the Individual appenders threshold.
+
+<img src="https://lh3.googleusercontent.com/8jv9waIKXe7RliSkRGR_nrg8IXXlgdPDzsKvoROAM9EDFZFB6iPVYJz6V-DFHW4JHYfgnaB933bd" width="331" height="250"/>
+
+In the Loggers tab, you can either configure the logging level for all loggers at once in the corresponding drop-down menu or change this setting for each of the Logger.
+
+![](https://lh3.googleusercontent.com/uIkKWFwyChkpSLaXhyrgMjvZp-sx449ltHijGSYp3FhP1OWeicjwkSCWfG4lo7FXHLw1gzA5nEvS)
+
+By navigating to the “As text” tab, you can see the same settings displayed in the text manner.  
+
+![](https://lh3.googleusercontent.com/oGb3tocS2i6qlXW6MORmKk0Z972CXgLk4PJRLAi_Ft8MwHaedWsC0NHr7OvYCjsQjaivCJ7Uv3Lu)
+
+You can either Apply <img src="https://lh3.googleusercontent.com/omKE8ox2gIKm5oQ4ggjprDhJOOvi2IgDbb2B_QETJBsQafaUFz99DHp4JWNNeXtXow9dIEM-zGQ3" width="140" height="45"/> or restore the settings <img src="https://lh3.googleusercontent.com/wFeV9xtiB5QQ4HLSHkj5vAUTqawOUQ0Y_wJ3Bl5AfBJkpb8gmITt2MFxIrqYamf2XHX1OQMP-5aG" width="150" height="42"/> after making the changes.
+
+#### 5.7.4 Workspace
+
+Sailfish workspaces allow you to keep the main Sailfish distribution, user configurations and dictionaries separated. This makes it possible to upgrade Sailfish or dictionaries leaving the user files as reports, matrices and database connection settings unchanged. Among single project needs, such customization can vary, and it was decided to introduce several workspaces.
+
+The environment settings which can be changed are displayed below:
+
+![](https://lh3.googleusercontent.com/0OX1-JC3KziJPjasXZsDcF5ff7vJik6jUJsItE-mBOcGG34GOTJNUO0cPWtLZbx17hwK4gHjzJGd)
+
+ - **Notification If Services Not Started** – is used to notify the user, before matrix execution is started, if the services specified in the test script are not started.
+
+This feature can be useful when running the test scripts manually, because it allows to take an action before the execution is started.
+
+If Notification If Services Not Started=true, and at least one of the services specified in the matrix is not started, the execution of the test script will be on hold, which would be observed on the Test scripts page in the Reports, and on the Matrix execution panel the user will see: ’The following services have not been started’ (not started services will be listed). The user will be able to move to another step, continue or stop the execution.
+
+ - **Max Storage Queue Size** – maximum MQ volume capacity in RAM for saving messages in HDD. If the memory is full, the arrived messages will not be stored. These messages will not be displayed on the Messages page, neither in the ‘All Messages’ table in the report and will not be found using the retrieve action. MQ overflow can be provoked by the arrival of a large number of messages. The ‘Max Storage Queue Size’ functionality allows preventing JVM crash with OutOfMemory error.
+ 
+ - **Excluded Messages** – messages which will not be stored in the DB, and the user will not see them in the report or in the Messages page.
+
+The excluded messages must be listed separated by commas and must have the same names as the ones set in the dictionary.
+
+This feature might be useful for messages like Heartbeat – this will allow to decrease the size of the report, thus, saving memory, excluding undescriptive messages.
+
+ - **Fail Unexpected** – the setting that allows the user to set up the default value in the #faild_unexpected field, which sets the way of comparing the messages, for example, in the receive action.
+
+Possible values in the #faild_unexpected field:
+
+N or n – only filtered fields are checked;
+
+Y or n – all fields in the message are checked;
+
+A or a – all fields in the message as well as the message structure are checked.
+
+ - **Comparison Precision** - allows to set up the default sensibility of numeric values with a floating point. The values are considered equal when their absolute difference does not exceed the set value.
+
+Comparison Precision is considered when Receive actions are executed and can be re-set up using the Precision application function.
+
+ - **Matrix Compiler Priority** – is used for regulating the priority between the Matrices compilation and the rest of the actions: start of the services, matrices execution and general Sailfish processes.
+
+Integer values have to be specified: 1 – minimal priority, 10 – maximum priority. By default, 5 is used.
+
+ - **Store Admin Messages** – the setting that allows the user to store or not to store admin messages in HDD storage (e.g. messages for creating, maintaining and closing the connections between the services and the target server).
+
+If admin messages are being stored, they will not be displayed in the report or on the Messages page, and they will not be obtained via the retrieve action.
+
+Not storing admin messages will save the space in HDD storage.
+
+ - **Async Run Matrix** – this parameter is used for changing the matrix execution mode.
+
+false – sequential execution (only one matrix will be executed at once);
+
+true – execution in parallel (this mode allows to run up to 3 matrices at once, unless the same services are used in these matrices).
+
+ - **File Storage Path** – the directory where the files which contain all the sent/received messages are stored.
+ 
+ - **Storage Type** – this setting allows to set the type of HDD storage used for the long-term storage of the received/sent messages.
+
+Supported storage types:
+
+file – for each message, a separate file is created in the directory specified in the ‘File Storage Path’ field. This type of storage is recommended to be used when opening Sailfish for a short period of time: to check the connection to the test system, to run a smoke test, for demo demonstration.
+
+When using this storage type, the user cannot query the messages on the Messages page.
+
+db – messages are saved in a Database. The DB connection should be set up in the Database tab. This storage type is recommended for long-term work with Sailfish.
+
+ - **Relevant Messages Sorting Mode** – this setting allows to change the way of displaying similar messages in the failed actions of the report.
+
+Supported parameters:
+
+ARRIVAL_TIME – similar messages will be displayed in the same order as they have been received by the service (by default);
+
+FAILED_FIELDS – similar messages will be displayed in the report sorted by the number of failed fields, from low to high. This function is only supported in an HTML report.
+
+**NOTE!:** Changes of the following settings will be applied only after Sailfish restart:
+
+ - Max Storage Queue Size
+ - Excluded messages
+ - Comparison Precision
+ - Matrix Compiler Priority
+ - Store Admin Messages
+ - Async Run Matrix
+ - File Storage Path
+ - Storage Type
+
+#### 5.7.5 User Events
+
+By selecting the Priority from the drop-down menu, it is possible to see all the related events.
+
+<img src="https://lh3.googleusercontent.com/X3GEV4gm4qi_fvDCNKOyZYTj7BINflzXcMiaXqt3mVKXBmullhE9SPznkBhz1COOGnF9J1QHKQUp" width="180" height="206"/>
+
+The messages will be displayed in the right part of the window.
+
+![](https://lh3.googleusercontent.com/KpeEHVsRXnKJfhE_Xgh16WtrQjoidQiUTPwArZyk0YC94bamuFom4pS41u6vsMPQwPv23ZjjkSKr)
+
+#### 5.7.6 Statistics DB
+
+The collection of statistics allows to accumulate the test execution data, as information about matrices, timing, fails, etc., which allows the user to make test analysis, such as:
+
+ - Monitoring of the current work;
+ - Test runs history revision of each test case (which can be found by its unique #id);
+ - Analysis of test execution reports;
+ - Test suite runs comparison.
+
+To save the information about matrices runs, a separate DBMS is used (MySQL and Postgresql are currently supported).
+
+First, the user has to create a DB using one of the create_mysql_statistics_db/create_postgresql_statistics_db scripts, which can be found in the Sailfish core distributive, DB folder; or set up the connection to an existing DB from Configuration page > Statistics DB tab in Sailfish Web GUI.
+
+If the user tries to connect to a newly created DB or a DB with the schema version below the current one, it will look as below.
+
+The user will need to migrate the newly created DB.
+
+![](https://lh3.googleusercontent.com/8xwh9HohpPyBakHh9Mr8k6IsL0XlWTav13Wbu4WAOpyF7-jGT-MzJKOQ19cz9qyN5W5g39Q_TemU)
+
+Then, the user can change the Statistics database setup on the Sailfish Configuration page in the Statistics DB section.
+
+![](https://lh3.googleusercontent.com/aiwDkQ60jGOgEPUzSIUKeThtX8jArUJCFdp2KcfWS8RRVtUY16v_CK-l9rrwb78w184HO1QKVuam)
+
+Check the "Store matrix execution statistics in statistics DB" and press “Apply”.
+
+<img src="https://lh3.googleusercontent.com/sW5_3KnJ_bZwEPGNvjxAJLZVlkQ1O9WYPmWYFR_7hQeNx4by0yBkQHMravmlSkXBqS9jtnLGewks" width="374" height="49"/>
+
+You can also remove all the messages and service events by pressing the ‘Clean’ button.
+
+<img src="https://lh3.googleusercontent.com/LrIAuzRYG3LCDQFwNfeJDYLHF_myzKjf5s4peFgQoY1WgHc8Nq0o8-ryw4oJw_ZCJT7DsGumjG9U" width="300" height="122"/>
+
+**NOTE!:** Several Sailfish instances on different hosts can be configured to use the same statistics database. Thus, all statistics from all configured hosts will be aggregated in the same database and can be retrieved from different hosts.
+
+#### 5.7.7 Flight Recorder
+
+Flight Recorder is used for profiling recording (how many files have been run, how many resources have been spent, etc.)
+
+Note: Flight Recorder is currently being incubated.
+
+![](https://lh3.googleusercontent.com/2CB57NU7PjzbfgUnzlg9tDeeboKAL8eCzvBPOfuvwRlNTydrbZNEXapcLBfZ1Hpblj1XcoXIjBgF)
+
+#### 5.7.8 NetDumper
+
+NetDumper has been developed to record pickups for network traffic recording.
+
+NetDumper has to be connected to a specific REST API instrument which is integrated into Sailfish before running a matrix, so that the network traffic is recorded. Pickups are attached to the execution reports.
+
+Note: NetDumper is currently being incubated.
+
+![](https://lh3.googleusercontent.com/caRuYFM5zJqz9Hal1u96QF9oEYaLLPvQ5ms_l8SLrBEJ5Hw0VlWQcQLglQjS4T10SW4O03Hp1_Ao)
+
+#### 5.7.9 Machine Learning
+
+The machine Learning functionality is used for getting machine learning data and analyzing the execution reports.
+
+For analyzing the reports, an additional plugin must be integrated into Sailfish; the plugin depends on the project/client, etc. This plugin is developed based on the existing reports of a team and the logic of failing or passing the actions. Before this plugin is developed, test data should be collected.
+
+Ready to receive the training data functionality – is used for collecting the test data, which, afterwards, will be used for the logic to be integrated in the plugin.
+
+The status of ExtensionML shows if the plugin is integrated into Sailfish.
+
+![](https://lh3.googleusercontent.com/K9wSlhMfiq_jnKaOCL0MKC6dbm07fbz2BNvFjNH4U1If0r1BfJyM2dv2NGr1KbGeU2Zxm8aCwlc7)
+
+By pressing Download ML dump, a .zip archive with training data will be downloaded.
+
+#### 5.7.10 Email Notification
+
+On the Sailfish Configuration page in the EMail Notification section it is possible to enable Email Service by ticking <img src="https://lh3.googleusercontent.com/vZKKGP9qE6ctNPtEdxhmlAvqGO-rUWSO9_NNIr1-ykGfVXkIj66_bScvV5XJ56KyJLHmOs3NuLyT" width="180" height="50"/> checkbox and change the email settings.
+
+Email Notification functionality is used for configuration of sending notifications with the execution results to the user’s email.
+
+1. First, Email service should be set up.
+
+Example of Email Notification setup is shown below:
+
+![](https://lh3.googleusercontent.com/ckpmu9Y1QR81yI62PowpVDH1SULxXH-k1W3iOw3NlqGnuWU-6MyiGmsGs6DKoOn4nqaON8qA3QD_)
+
+2. Then, the Big Button notification should be set up.
+
+Example is shown below:
+
+![](https://lh3.googleusercontent.com/hpODK-yP8dBAqGqZv8wAoBQF4XqV4sN7UmT0UHtvfA0i_7OEbPmEVEgtlST11sXCETvFY9tocKq1)
+
+3. In Big Button config, the “send_email” action should be specified in the “execute_on_passed” and/or “execute_on_failed” and/or “execute_on_conditionally_passed” columns.
+
+Example:
+
+![](https://lh3.googleusercontent.com/w0ZZs3ItODGKR6hDQkYa1xjrREFGMd7TRd7ASkWTGEEl4XbXAqYi8jdWIb7vvGmujrak3YiGfhra)
+
+4. After running the Big Button config, you will receive the notification.
+
+![](https://lh3.googleusercontent.com/xWtjHZWwIW-maJs9c15zNGZgbDxDYxy7VSNDPyWRNllIjIF9-P0TAJb6HCdcaG69TAO6ZEeeLWc8)
+
+#### 5.7.11 Cleanup
+
+Cleanup can be performed in the Cleanup tab on the Sailfish Configuration page.
+
+First, select day/time from which the cleanup should be performed.
+
+<img src="https://lh3.googleusercontent.com/1hQFnJO7ryzpD_piXM83k6DNgTQKUbMYkLhwu5r28-gM_bGH9kH0tRMbLCQ3HoafiIqNckjyV0tQ" width="400" height="350"/>
+
+Then, tick the corresponding checkboxes depending on whether you need to clean the reports, matrices, etc.
+
+<img src="https://lh3.googleusercontent.com/YXW8mso39i19ThtF8QXvpi_wY4dldJ_mGSt6fbaDBSY84YxwC1MdyVNqnTT8TFZSmcG4Osjmf4JQ" width="480" height="440"/>
+
+Once ticked, press <img src="https://lh3.googleusercontent.com/pQQikeG5Ie2LjNM-XaTyibEJfmzWjjsZsZOPL3yPz0ByqQIRqETUy9vXUa_2UlVIAd49YBUIgT-v" width="150" height="88"/> button to perform the cleanup.
+
+#### 5.7.12 Big Button
+
+Using Big Button, the user can run several matrices on different instances of Sailfish, which are connected, and obtain execution reports on the main one.
+
+![](https://lh3.googleusercontent.com/RW65x81t2rfQ49uI06z-MVbHjBgX1NcqFklumxjI0O5DIHeNfRE-EyzKstex6TKyWD9gCFOZVLWs)
+
