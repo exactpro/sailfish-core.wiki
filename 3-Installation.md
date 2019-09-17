@@ -30,7 +30,7 @@ Usually, the archive with the core set of files contains the following: DB, Tomc
 
 9. The <<tmp>tmp>/DB folder contains different scripts for creating databases. There are ready-made sets of scripts for MySQL and PostgreSQL.
 
-10.  For example, you can choose the create_mysql_db.sh file to define the correct parameters of the database. It may also be required to set up a “superuser” password. You can pass the required options as script arguments (create_mysql_db.sh -superpaassword <<super user name>super user name>).
+10.  For example, you can choose the create_mysql_db.sh file to define the correct parameters of the database. It may also be required to set up a “superuser” password. You can pass the required options as script arguments (create_mysql_db.sh -superpassword <<superuser password>superuser password> -superuser <<superuser name>superuser name>).
 
 11.  Save the changes to the create_mysql_db.sh file and launch it to create the DB for Sailfish.
 
