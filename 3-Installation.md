@@ -8,11 +8,11 @@ Before starting the installation of Sailfish on a computer, make sure that it me
 
 1. Create 2 folders on any disc with a sufficient amount of space: Sailfish/  - it will contain the application itself, and tmp/ – a temporary folder for archives.
 
-2. Download the Tomcat server (apache-tomcat-8.x.xx or higher, e.g.: [http://mirror.linux-ia64.org/apache/tomcat/tomcat-9/v9.0.12/bin/](http://mirror.linux-ia64.org/apache/tomcat/tomcat-9/v9.0.12/bin/) pache-tomcat-9.0.12.tar.gz).
+2. Download the Tomcat server (apache-tomcat-8.x.xx or higher, e.g.: [apache-tomcat-9.0.24.zip](http://archive.apache.org/dist/tomcat/tomcat-9/v9.0.24/bin/apache-tomcat-9.0.24.zip)).
 
 3. Unpack it to the Sailfish folder created in step 1 above.
 
-**NOTE!:** Please note that Apache Tomcat is not a part of the Sailfish installation archive and should be installed separately ([https://tomcat.apache.org/download-90.cgi](https://tomcat.apache.org/download-90.cgi)).
+**NOTE!:** Please note that Apache Tomcat is not a part of the Sailfish installation archive and should be installed separately. You can download distribution suitable for your OS from here: [https://tomcat.apache.org/download-90.cgi](https://tomcat.apache.org/download-90.cgi).
 
 4. Download a set of Sailfish installation files – the core distributive for Sailfish and the required plug-ins. (Alternatively, you can request them from GitHub [https://github.com/Exactpro/sailfish-core](https://github.com/Exactpro/sailfish-core)).
 
