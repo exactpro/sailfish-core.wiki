@@ -82,6 +82,8 @@
 
 5.7.12 Big Button
 
+5.8 Big Button Page
+
 6 Sailfish Test Scripts basics	
 
 6.1 Test Actions	
