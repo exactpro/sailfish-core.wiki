@@ -627,3 +627,68 @@ Using Big Button, the user can run several matrices on different instances of Sa
 
 ![](https://lh3.googleusercontent.com/RW65x81t2rfQ49uI06z-MVbHjBgX1NcqFklumxjI0O5DIHeNfRE-EyzKstex6TKyWD9gCFOZVLWs)
 
+### 5.8 Big Button Page
+
+This is the page for automated execution of a structured test library.
+
+Big Button functionality allows the user to run several matrices on different instances of Sailfish connected between each other and obtain execution reports on the main instance of Sailfish.
+
+![](https://lh3.googleusercontent.com/lQa-d5tLYMWKQ17dEw-UerO7UcHmO6LqAaJ-xJR5l9WgfIXPmqQAVdhL1eZdQHKaaHK0A05AoT7p)
+
+For working with BB the user will need:
+
+- to have the BB configuration in .csv format;
+- one or more started Sailfish instances;
+- to have the library of scripts and services for the workspace.
+
+Main possibilities when working with BB are the following:
+
+- individual and general setup of the parameters for the test set run;
+- monitoring the test execution on several instances of Sailfish and changing the test script execution order, in case of unavailability of one Sailfish instance;
+- collection of the statistics on test runs on all instances of Sailfish;
+- REST API supported.
+
+First, the user should load the configuration file from the local machine and, then, press Submit button.
+
+![](https://lh3.googleusercontent.com/96Xqms1mOb_2fmsI-1ZFQrigPdfrgXduPKGVMNYqNuEEZYDO-7wLKcRrvGOD5Hc4GPg3twMtM1WA)
+
+Then, the user can proceed with the execution of the script by pressing Start.
+
+![](https://lh3.googleusercontent.com/RYtg3z1aaqGJltPy6jEWnEh8gYsb0YbEO8GQ5uGVjjb0Yt0CdrISot9vZIYq-kDJ5ETmUAkG4Lwo)
+
+After the Start action is chosen and before the execution starts, a dialog is offered to the user requesting (optionally) to clean old data such as Sailfish logs, BB execution reports, etc.
+
+Note: In case the user presses the Never button, once the corresponding setting in the Big Button tab in Sailfish is changed, the pop-up window with pre-run cleanup option will be shown again.
+
+![](https://lh3.googleusercontent.com/Ltbq_DqdEp2z6mubKIb7vPu3BE1wSb4nbruMr5zwGNdVukuUdeq35bQjViBdQyxZWpreqgGnssAf)
+
+The process of running the BB test script will look as below:
+
+![](https://lh3.googleusercontent.com/9uQQ2wsOES3oebISJEd7_YiRCp-eMSFw6SnTRK_qk5e9V8eCfppAR06Ex9PgWU6XMMldia13dxpA)
+
+Once the execution is done the Big Button execution status and the results can be observed.
+
+![](https://lh3.googleusercontent.com/DkWLv8q3xZZ3eIBwYWn-UxoFCsbu4UP1PEuYJiG9JmuGHBG08WYTSFX_C-wZntiQ1LriDqFtS3MO)
+
+After execution, a high-level summary report is available for download in .csv format with the following information:
+
+· Executed Scripts;
+
+· Status (Executed, Interrupted or Init failed);
+
+· The number of passed test cases per a script;
+
+· The number of conditionally passed test cases per script;
+
+· The number of failed test cases per a script.
+
+![](https://lh3.googleusercontent.com/s9n8D_Cg67OIdwsUwLKsnGIIcXXFvDrM3njUCC9RGsgcr9gJG5MfHVTPvqg-5Dd22MfVb2jxg4Fq)
+
+You can download the report with the results by pressing Download Report on the left part of the window:
+
+![](https://lh3.googleusercontent.com/ROFMobauZV2-Tn6XUbvFq4ULwR7G0qt1bexVB51RvFMoXYp81BV-wWgAGmaV767Da9Kl6BHpfVty)
+
+The results will be shown in the .csv file as below:
+
+![](https://lh3.googleusercontent.com/JUiNFhZvvzSiJSxC5ZQ-u8G3vRA81m2sxW2k-30O44yEhqmpBLBiEqdNq6waN7UjKOW2f_bahxxX)
+
