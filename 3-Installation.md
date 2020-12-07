@@ -74,7 +74,7 @@ It’s required to configure a separate demogui folder in the Sailfish/apache-to
 
 3. Copy the /demogui folder and rename it, e.g. demogui2.
 
-<img src="https://lh3.googleusercontent.com/iyi74HshtzkySbkkZLva3vKCNlPgSNvN4PHOUO9W9_XQqH0VqkGH5lgZ4Iq8g0ZDOGor3nA3LCBK" width="150" height="160" />
+[[img/3/3_1_1.png]]
 
 4. Navigate to the demoqui2/cfg  folder and update the hibernate.cfg.xml file as follows:
 
