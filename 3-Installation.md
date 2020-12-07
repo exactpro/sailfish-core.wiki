@@ -68,7 +68,7 @@ It’s required to configure a separate demogui folder in the Sailfish/apache-to
 
 1. To create a new DB, the create_mysql_db.sh file can be used (see section 3.1. point 8). Update the .sh file with the new DB name (e.g. sailfish2) and execute the .sh file:
 
-[[img/3/3_1_1/1.png]]
+[[img/3/3_3_1/1.png]]
 
 ![](https://lh3.googleusercontent.com/Bp53PN-BbK1dhwS0Aj5c15i1nvS9SZUGtaxEARuRfQiz3DzEyiYiv6a4XUSMa5geq7638PIuexED)
 
