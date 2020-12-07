@@ -70,8 +70,6 @@ It’s required to configure a separate demogui folder in the Sailfish/apache-to
 
 [[img/3/3_3_1/1.png]]
 
-![](https://lh3.googleusercontent.com/Bp53PN-BbK1dhwS0Aj5c15i1nvS9SZUGtaxEARuRfQiz3DzEyiYiv6a4XUSMa5geq7638PIuexED)
-
 2. Navigate to the Sailfish/apache-tomcat-8.5.33/webapps folder.
 
 3. Copy the /demogui folder and rename it, e.g. demogui2.
