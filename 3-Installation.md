@@ -18,7 +18,7 @@ Before starting the installation of Sailfish on a computer, make sure that it me
 
 Usually, the archive with the core set of files contains the following: DB, Tomcat, Workspace folders and a file named sfgui.war.
 
-<img src="img/3/3_3_1.png" width="700"/>
+<img src="img/3/3_1_1.png" width="700"/>
 
 5. Unzip the archive with the core set of files to the tmp/ folder created in  step 1 above.
 
