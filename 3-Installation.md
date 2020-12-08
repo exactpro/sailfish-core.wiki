@@ -80,7 +80,7 @@ It’s required to configure a separate demogui folder in the Sailfish/apache-to
 
 update the ‘hibernate.connection.url’ section with the corresponding new DB name:
 
-<img src="https://lh3.googleusercontent.com/QtNuhKU3mYl_In2J1blcja5UGQe4e4h-LUOHzottwFchGYWHD9fELPw3uAdQxPLfcDP36SngkfYT" width="660" />
+<img src="img/3/3_3_1/3.png" width="700"/>
 
 5. Navigate to the Sailfish/apache-tomcat-x.x.xx/bin/ directory and launch the startup.sh file.
 
