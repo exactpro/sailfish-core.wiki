@@ -49,6 +49,7 @@ Left click on a row with a Test Action name. A detailed report will open with in
 <img src="img/9/9_c.png" width="660"/>
 
 For the failed receive action the Comparison table with Expected and Actual values will be displayed as below.
+
 <img src="img/9/9_d.png" width="660"/>
 
 
