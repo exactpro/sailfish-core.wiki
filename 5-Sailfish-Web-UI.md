@@ -81,12 +81,12 @@ In order to create HQL queries using “Wizard”, the user should follow the st
 
 1. Click on the “Wizard” icon. The “Wizard” window opens:
 
-<img src="img/5/5_3/5_3_d/1.png" width="640"/>
+<img src="img/5/5_3/5_3_d/1.png" width="540"/>
 
 2. Pick one of the two options available: “Add rule” and “Add Group”. “Add rule” allows adding expressions which are executed side by side. “Add Group” allows adding expressions which are executed in a pre-assigned order. Also, two operations can be used: “OR” and “AND”. To create a query, select the required options Add rule or/and Add Group in the upper right corner of the window and operations OR/AND in the upper left corner of the window (a single operation for all rules and a particular operation for every group).
 3. Select a field in the table from the first drop-down list for every rule and group:
 
-<img src="img/5/5_3/5_3_d/2.png" width="640"/>
+<img src="img/5/5_3/5_3_d/2.png" width="540"/>
 
 Where:
  - Timestamp – the time when a message arrived;
@@ -99,21 +99,21 @@ Where:
 
 4. Select operators from the second drop-down list for every rule and group:
 
-<img src="img/5/5_3/5_3_d/3.png" width="640"/>
+<img src="img/5/5_3/5_3_d/3.png" width="540"/>
 
 5. Enter a value (if required) into the last field for every rule and group;
 
-<img src="img/5/5_3/5_3_d/4.png" width="640"/>
+<img src="img/5/5_3/5_3_d/4.png" width="540"/>
 
 6. Press the “Retrieve” button. The created query gets included into the “Query” field, and the messages in the table are sorted accordingly.
 
 Example: It’s required to filter messages by Add Order (**NOTE!:** the message name should be written without spaces as a dictionary or script). The following rule can be used:
 
-<img src="img/5/5_3/5_3_d/5.png" width="640"/>
+<img src="img/5/5_3/5_3_d/5.png" width="540"/>
 
 Then, it’s required to filter AddOrder messages from the User1 service. To achieve that, add a new rule with the following rule using operation AND:
 
-<img src="img/5/5_3/5_3_d/6.png" width="640"/>
+<img src="img/5/5_3/5_3_d/6.png" width="540"/>
 
 After “Retrieve” is pressed, the messages are filtered by the following query: msg_name = 'AddOrder' AND from_service = 'User1'.
 
@@ -230,7 +230,7 @@ f) Populate the fields in the window that pops up (if required) and press “OK�
 
 The field gets added to the message as a reference field:
 
-<img src="img/5/5_5/5_5_1/15.png" width="500"/>
+<img src="img/5/5_5/5_5_1/15.png" width="640"/>
 
 g) Expand the field by clicking on the left button and add attributes (if required) by clicking on <img src="img/5/5_5/5_5_1/10.png"/> near the Attributes (**NOTE!:** all fields are mandatory in the pop-up window, as described above).
 
@@ -320,7 +320,7 @@ The search form with searching options and plugins installed is displayed in the
  - Languages – the supported matrix languages;
  - Matrix providers – the implemented methods of loading matrices to Sailfish.
 
-<img src="img/5/5_6/2.png" width="350"/>
+<img src="img/5/5_6/2.png" width="400"/>
 
 You can find help on the Actions, the group types of which are listed below:
 
@@ -341,7 +341,7 @@ On the Sailfish Help page you can also find tips on how to use Date, Math and ot
 
 The implemented dictionaries are listed as follows:
 
-<img src="img/5/5_6/6.png" width="200"/>
+<img src="img/5/5_6/6.png" width="300"/>
 
 By selecting the dictionary and the message, it is possible to see Help on each of the fields.
 
