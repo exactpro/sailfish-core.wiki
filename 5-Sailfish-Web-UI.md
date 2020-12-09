@@ -59,6 +59,7 @@ The Test Scripts tab allows the user to perform the following:
  - Either the entire matrix can be launched, or certain test cases within a matrix can be selected and launched for execution (in the text panel opposite the script name);
 
 <img src="img/5/5_2/5_2_3/4.png" width="660"/>
+
 -   View the list of matrices that have been run or enqueued for execution;
 -   For matrices that have been executed, you are able to view an executed test case report. The report contains step-by-step information about the outcome of each test case and each sent and received message.
 
@@ -70,7 +71,7 @@ The Messages tab allows the user to interact with the “Messages” table in th
  - The “Wizard” and “Query” fields are used to create HQL (Hibernate Query Language) queries (more information regarding HQL is available here: [http://docs.jboss.org/hibernate/orm/3.3/reference/en/html/queryhql.html](http://docs.jboss.org/hibernate/orm/3.3/reference/en/html/queryhql.html));
  - The “Limit” field is used to set the user’s query limit;
  - The “Columns” field (when clicked) provides a drop-down list with fields available for showing in UI;
-<img src="img/5/5_3/5_3_b.png" width="150"/>
+<img src="img/5/5_3/5_3_b.png" width="100"/>
 
  - The ‘Show/Hide raw messages’ button to the left of each message opens a raw message in Hex and a human-readable format.
 
@@ -122,7 +123,7 @@ After “Retrieve” is pressed, the messages are filtered by the following quer
 
 All folders that exist on the local disk  under <Deployed Tomcat<Deployed Tomcat>>/webapps/sfgui/  are listed here and can be accessed from the Sailfish  web GUI. The path to the folder can be specified in the “Path” field.
 
-<img src="img/5/5_4/2.png" width="300"/>
+<img src="img/5/5_4/2.png" width="400"/>
 
 Once the folder is selected, the top panel gets activated.
 
@@ -134,7 +135,7 @@ It is also possible to get the folder size by selecting the folder and pressing 
 
 <img src="img/5/5_4/6.png" width="660"/>
 
-You can download the selected folder as .ZIP by pressing <img src="img/5/5_4/7.png" width="40"/> or download selected file by pressing <img src="img/5/5_4/8.png" width="40"/>. To show file content, press <img src="img/5/5_4/9.png" width="40"/>.
+You can download the selected folder as .ZIP by pressing <img src="img/5/5_4/7.png" width="30"/> or download selected file by pressing <img src="img/5/5_4/8.png" width="30"/>. To show file content, press <img src="img/5/5_4/9.png" width="30"/>.
 
 Note: Logs of Sailfish  services can be found in ‘\logs\services\<environment name> path’.
 
@@ -172,11 +173,11 @@ a) To add a message, click on “Add message”. In the window that pops up, spe
 
 Example:
 
-<img src="img/5/5_5/5_5_1/4.png" width="400"/>
+<img src="img/5/5_5/5_5_1/4.png" width="500"/>
 
 b) Expand the message by clicking on the left button and add attributes to the message (if required) by clicking on <img src="img/5/5_5/5_5_1/5.png"/> near the Attributes:
 
-<img src="img/5/5_5/5_5_1/6.png" width="400"/>
+<img src="img/5/5_5/5_5_1/6.png" width="500"/>
 
 c) In the window that pops up, all fields are mandatory:
 
@@ -209,11 +210,11 @@ b) After populating the fields, press “OK”. The field is added to the fields
 
 Example:
 
-<img src="img/5/5_5/5_5_1/9.png" width="400"/>
+<img src="img/5/5_5/5_5_1/9.png" width="500"/>
 
 c) Expand the field by clicking on the left button and add attributes and values to the field (if required) by clicking on <img src="img/5/5_5/5_5_1/10.png"/> near the Attributes and <img src="img/5/5_5/5_5_1/10.png"/> near the Values.
 
-<img src="img/5/5_5/5_5_1/11.png" width="400"/>
+<img src="img/5/5_5/5_5_1/11.png" width="500"/>
 
 In the window that pops up, all the fields are mandatory and should be specified as described above.
 
@@ -229,7 +230,7 @@ f) Populate the fields in the window that pops up (if required) and press “OK�
 
 The field gets added to the message as a reference field:
 
-<img src="img/5/5_5/5_5_1/15.png" width="400"/>
+<img src="img/5/5_5/5_5_1/15.png" width="500"/>
 
 g) Expand the field by clicking on the left button and add attributes (if required) by clicking on <img src="img/5/5_5/5_5_1/10.png"/> near the Attributes (**NOTE!:** all fields are mandatory in the pop-up window, as described above).
 
@@ -319,11 +320,11 @@ The search form with searching options and plugins installed is displayed in the
  - Languages – the supported matrix languages;
  - Matrix providers – the implemented methods of loading matrices to Sailfish.
 
-<img src="img/5/5_6/2.png" width="250"/>
+<img src="img/5/5_6/2.png" width="350"/>
 
 You can find help on the Actions, the group types of which are listed below:
 
-<img src="img/5/5_6/3.png" width="150"/>
+<img src="img/5/5_6/3.png" width="250"/>
 
  - Common Actions – a set of basic actions for performing simple tasks;
  - Fake Actions – actions that emulate receiving fake messages; these actions are used in automated testing;
@@ -340,7 +341,7 @@ On the Sailfish Help page you can also find tips on how to use Date, Math and ot
 
 The implemented dictionaries are listed as follows:
 
-<img src="img/5/5_6/6.png"/>
+<img src="img/5/5_6/6.png" width="200"/>
 
 By selecting the dictionary and the message, it is possible to see Help on each of the fields.
 
@@ -350,7 +351,7 @@ Example of Help on a MessageType Field:
 
 Clicking on a particular field gives the option to Copy to clipboard by clicking on <img src="img/5/5_6/8.png" width="170"/> and the option to Set custom header by clicking on <img src="img/5/5_6/9.png" width="150"/> in the top right part of the window.
 
-Alternatively, you can type the name of the action/message in the <img src="img/5/5_6/10.png" width="425"/> field in the top left part of the window to get a help window on it.
+Alternatively, you can type the name of the action/message in the <img src="img/5/5_6/10.png" width="375"/> field in the top left part of the window to get a help window on it.
 
 By clicking on <img src="img/5/5_6/11.png" width="30"/> you can choose the search parameters.
 
@@ -583,7 +584,7 @@ By pressing Download ML dump, a .zip archive with training data will be download
 
 #### 5.7.10 Email Notification
 
-On the Sailfish Configuration page in the EMail Notification section it is possible to enable Email Service by ticking <img src="img/5/5_7/5_7_10/1.png" width="230"/> checkbox and change the email settings.
+On the Sailfish Configuration page in the EMail Notification section it is possible to enable Email Service by ticking <img src="img/5/5_7/5_7_10/1.png" width="150"/> checkbox and change the email settings.
 
 Email Notification functionality is used for configuration of sending notifications with the execution results to the user’s email.
 
@@ -615,7 +616,7 @@ Cleanup can be performed in the Cleanup tab on the Sailfish Configuration page.
 
 First, select day/time from which the cleanup should be performed.
 
-<img src="img/5/5_7/5_7_11/1.png" width="200"/>
+<img src="img/5/5_7/5_7_11/1.png" width="250"/>
 
 Then, tick the corresponding checkboxes depending on whether you need to clean the reports, matrices, etc.
 
