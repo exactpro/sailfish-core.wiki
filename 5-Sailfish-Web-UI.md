@@ -70,7 +70,7 @@ The Messages tab allows the user to interact with the “Messages” table in th
  - The “Wizard” and “Query” fields are used to create HQL (Hibernate Query Language) queries (more information regarding HQL is available here: [http://docs.jboss.org/hibernate/orm/3.3/reference/en/html/queryhql.html](http://docs.jboss.org/hibernate/orm/3.3/reference/en/html/queryhql.html));
  - The “Limit” field is used to set the user’s query limit;
  - The “Columns” field (when clicked) provides a drop-down list with fields available for showing in UI;
-<img src="img/5/5_3/5_3_b.png" width="200"/>
+<img src="img/5/5_3/5_3_b.png" width="150"/>
 
  - The ‘Show/Hide raw messages’ button to the left of each message opens a raw message in Hex and a human-readable format.
 
@@ -233,7 +233,7 @@ The field gets added to the message as a reference field:
 
 g) Expand the field by clicking on the left button and add attributes (if required) by clicking on <img src="img/5/5_5/5_5_1/10.png"/> near the Attributes (**NOTE!:** all fields are mandatory in the pop-up window, as described above).
 
-<img src="img/5/5_5/5_5_1/16.png"/ width="640">
+<img src="img/5/5_5/5_5_1/16.png" width="640"/>
 
 2) The second way is adding a field straight into a message. To achieve that, perform the following actions:
 
@@ -273,7 +273,7 @@ To validate the dictionary to make sure it matches the service that the dictiona
 
 1. Choose a validator which matches the service the dictionary is used for:
 
-<img src="img/5/5_5/5_5_2.png"/ width="220">
+<img src="img/5/5_5/5_5_2.png" width="220"/>
 
 2. After selecting a validator, a dictionary will be checked with the validator right away. A pop-up message appears, displaying errors, if there are any.
 
