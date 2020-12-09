@@ -5,84 +5,87 @@
 The “Environment” tab in Sailfish, allows the user to manage the services and their parameters. “Services” in Sailfish  are used for configuring settings for specific connections.
 
 If there is a need to verify the same business scenario on another system – it is not necessary to re-build your test script – you can simply change the connection to the environment and run the existing script without any modifications.
-<img src="img/5/5_1/1.png" width="700"/>
+
+<img src="img/5/5_1/1.png" width="660"/>
+
 A new service can be added by pressing the “Add” button:
 
-<img src="https://lh3.googleusercontent.com/ZVhCS-dzryfrEcjfhzUJQuIuxW3UY-LTF1rm1AAl0w-CajcEkLKSf1-dZlcFd8LH10YrArk5S3IW" width="300" height="150" />
+<img src="img/5/5_1/2.png"/>
 
 Service parameters also need to be specified. There are Required and Optional parameters. The Required parameters will be taken by Sailfish as key values.
 
-![](https://lh3.googleusercontent.com/wNVgrN4gtgGxt-lw1amQye2YyqTtVUo9C6Y_wJDR2EHUHyEun-KMqUHYOnWykWMsUgtuf87nojAp)
+<img src="img/5/5_1/3.png" width="660"/>
 
 Below is the example of a Test Service Required and Optional parameters setup for a FIX client.
-![](https://lh3.googleusercontent.com/pcMuGOVUtTKKRJase6LHBaWMJRrGEUvecg3pT60UbUOKR8aFJeGE_Je6N6Zws6r0wkEvQ53o-FEQ)
-![](https://lh3.googleusercontent.com/zZkVaoWGGCGk2wCa_jAgN2LPQJMYzpQcubIDZc6-lixPrFPPCVaBZWklFGZAHtvQhJo2T__pAabG)
-![](https://lh3.googleusercontent.com/sSJ9kBkM6U4Vc8hEsDy1LBdwUiM9yQ6ODmewze_xl7eIzN1IxwmQa3LhasXCZYKJGGb525LJw0t2)
-![](https://lh3.googleusercontent.com/ZU1In2NdZx2btCIpAe5SfT5Dlr4qB4d9BI4dWkTK3s_ZMPBWHB5fL3FTdbSS012zY-ihN-rhT3sK)
-![](https://lh3.googleusercontent.com/PTAbyNXzFEXbGzSXcOxiC33gVtSuAYEslDwqP7Zx2w761uIjAbWVZDVupWF90fOH2ynoGKNd4yFz)
-![](https://lh3.googleusercontent.com/YFASc1iFum4UtdWdXBKWl8O4nDLOG74pkGUdiUfWlANcoygEVgWFlGraPSKTNC1vUbxzKvmlN0g1)
-![](https://lh3.googleusercontent.com/UO-xHqkVqVFWxT0QXU6VRBFe5xPDBYAxk0jmuUoEWP9STYZWY6AzfhalM0sCFnqbCcHm42wENh11)
+
+<img src="img/5/5_1/4.png" width="660"/>
+<img src="img/5/5_1/5.png" width="660"/>
+<img src="img/5/5_1/6.png" width="660"/>
+<img src="img/5/5_1/7.png" width="660"/>
+<img src="img/5/5_1/8.png" width="660"/>
+<img src="img/5/5_1/9.png" width="660"/>
 
 Once the environment is configured, the connection can be started by pressing “Start”.
-![](https://lh3.googleusercontent.com/EMvgTXe5rlzrQROp7tDEEUKipQcwk-lOS5mSAd-vDgQ4Dn2zeRaaBuRDFphuEu89G4V1F2kk5ob9)
+
+<img src="img/5/5_1/10.png" width="660"/>
 
 If it is started successfully, you will see the “Started” status.
 
-![](https://lh3.googleusercontent.com/UO-xHqkVqVFWxT0QXU6VRBFe5xPDBYAxk0jmuUoEWP9STYZWY6AzfhalM0sCFnqbCcHm42wENh11)
+<img src="img/5/5_1/11.png" width="660"/>
 
 If the connection configuration is incorrect, the status will be ERROR.  
 If a connection can't be established at the current time, the status will be WARNING.
 
 ### 5.2 Test Script Page
-![](https://lh3.googleusercontent.com/gHSXeR8ZNEZMEJ53-_vN2-yrephK3zeqk82A8uP3-LO7KqZJGRqD1nNJIEFE6tn6oAY8cFECzQzM)
+<img src="img/5/5_2/5_2.png" width="660"/>
 
 The Test Scripts tab allows the user to perform the following:
 1.  Upload an existing matrix (a CSV/XLS/XLSX file): the user can see all uploaded matrices as a list; the name, date and time of uploading are indicated;
 
-![](https://lh3.googleusercontent.com/yi76y7YY_gRxFVgCN4r1GquhYVYoFDm5onPdkBVQ7pyXNPhKnBsgnCA8RdXN84XynGuaZxQmYgiX)
+<img src="img/5/5_2/5_2_1.png" width="660"/>
 
 2.  Create an empty form, so that the users’ own test cases could be written within Sailfish editors;
 3.  Manage the list of uploaded or created matrices, i.e. to delete, edit, and launch a few selected matrices, a single matrix, or a group of matrices for execution. There are two options for launching the matrices for executions in the management panel at the bottom of the page:
- -  - ![](https://lh3.googleusercontent.com/6RsNXolXx9T89ABrqQO57du9sOVBS3hMaHp_Gy-gDRiGh19I_id47UMfYo_rlXYoxZ8edquLrBfL)Continue if Failed (if disabled, Sailfish will stop executing a test script after the first failed case and skip all the remaining test cases. Otherwise, the test script will execute all test cases in a script irrespective of failures);
- -  -  ![](https://lh3.googleusercontent.com/FAWCIRP3c3ywzlNahGEj-2ZTQ7ueSgMTZzp_4p7xfoueOxfhsMkaOtwOqw6CExHQwBGwGqqKG0tX)Autostart (if enabled, the test services required for execution of a test script will be started (and stopped after script execution) automatically. Otherwise, the user will have to start the services manually from the ‘Environment’ tab);
+ -  - <img src="img/5/5_2/5_2_3/1.png"/> Continue if Failed (if disabled, Sailfish will stop executing a test script after the first failed case and skip all the remaining test cases. Otherwise, the test script will execute all test cases in a script irrespective of failures);
+ -  - <img src="img/5/5_2/5_2_3/2.png"/> Autostart (if enabled, the test services required for execution of a test script will be started (and stopped after script execution) automatically. Otherwise, the user will have to start the services manually from the ‘Environment’ tab);
 
  - If the user selects a single matrix, the following options are available:
  -  - Edit the matrix in Sailfish editors: as plain text/grid editor;
  -  - Edit the matrix in an Excel table;
  -  - Launch the matrix for execution.
 
-![](https://lh3.googleusercontent.com/SaxYNaMk00yaATU0JUK1j_cYCHYLi6sxktOD47MQFepsMJVbi9YAQ51l5LsTp6oNlzYdLNAulpkg)
+<img src="img/5/5_2/5_2_3/3.png" width="660"/> 
 
  - Either the entire matrix can be launched, or certain test cases within a matrix can be selected and launched for execution (in the text panel opposite the script name);
 
-![](https://lh3.googleusercontent.com/pnh3cufInfyknPJ4pDmVM22Dpv1tu00w9_MqTN9KA78gfe_07PxB8YIlnMZV6ZnBZF_aJBge8h9u)
+<img src="img/5/5_2/5_2_3/4.png" width="660"/>
 -   View the list of matrices that have been run or enqueued for execution;
 -   For matrices that have been executed, you are able to view an executed test case report. The report contains step-by-step information about the outcome of each test case and each sent and received message.
 
 ### 5.3 Messages Page
-![](https://lh3.googleusercontent.com/9JHeiq0fCiS0MEwCy8A3nv21wqWqrEy_LelTG32mgM89RXzgMfijGgVSdyg14ffiIrXwIGRmgWvT)
+<img src="img/5/5_3/5_3_a.png" width="660"/>
 
 The Messages tab allows the user to interact with the “Messages” table in the Sailfish database. The table is used for storing messages from all services. The working area of the page is divided into the following sections:
 
  - The “Wizard” and “Query” fields are used to create HQL (Hibernate Query Language) queries (more information regarding HQL is available here: [http://docs.jboss.org/hibernate/orm/3.3/reference/en/html/queryhql.html](http://docs.jboss.org/hibernate/orm/3.3/reference/en/html/queryhql.html));
  - The “Limit” field is used to set the user’s query limit;
  - The “Columns” field (when clicked) provides a drop-down list with fields available for showing in UI;
-<img src="https://lh3.googleusercontent.com/sk0Ghyh_x63jOH6M7cgg8PID0R6t92CsqxuQIH4zcOywFMBR8WdrPz7BapLU1H-tWS9cZNHWhvbg" width="100" height="200"/>
+<img src="img/5/5_3/5_3_b.png"/>
 
  - The ‘Show/Hide raw messages’ button to the left of each message opens a raw message in Hex and a human-readable format.
 
-![](https://lh3.googleusercontent.com/2VzEjM8VFKlrt0QwQ6UCa5EIJWq7FB7khL7YfbHZQCcxASR_ryUsZSliFpUmPCsVTJvKGjWOMDnC)
+<img src="img/5/5_3/5_3_c.png" width="660"/>
 
 In order to create HQL queries using “Wizard”, the user should follow the steps below.
 
 1. Click on the “Wizard” icon. The “Wizard” window opens:
 
-![](https://lh3.googleusercontent.com/ZjWm11ifLgp_D0t2UOd0EITB4yRhhkRDO7w9zXgP97L6owXsB6Fu7R_X_oFWwRTeSoA5Tsx7PyZH)
+<img src="img/5/5_3/5_3_d/1.png" width="640"/>
 
 2. Pick one of the two options available: “Add rule” and “Add Group”. “Add rule” allows adding expressions which are executed side by side. “Add Group” allows adding expressions which are executed in a pre-assigned order. Also, two operations can be used: “OR” and “AND”. To create a query, select the required options Add rule or/and Add Group in the upper right corner of the window and operations OR/AND in the upper left corner of the window (a single operation for all rules and a particular operation for every group).
 3. Select a field in the table from the first drop-down list for every rule and group:
 
-![](https://lh3.googleusercontent.com/MCHppxhdTgznTvD6FB_Doqi_0dOASpoaeB32uvXoGpw102tMcL8GIcPu04cA_AvqQUi7bzh0vztm)
+<img src="img/5/5_3/5_3_d/2.png" width="640"/>
 
 Where:
  - Timestamp – the time when a message arrived;
@@ -95,43 +98,43 @@ Where:
 
 4. Select operators from the second drop-down list for every rule and group:
 
-![](https://lh3.googleusercontent.com/2Y6keHaiynMS9klM7Zrgq-z5AivQzBZennlpqnl3l6MddRg3Ofl4puaDw3TVQV0OyLKNHvv400nY)
+<img src="img/5/5_3/5_3_d/3.png" width="640"/>
 
 5. Enter a value (if required) into the last field for every rule and group;
 
-![](https://lh3.googleusercontent.com/GaJj2H4j5Wkv-7SeW8_srbNCfmLNDK7zGuTGIxpiaX_nxGYwui-fDrzEupWxDX0teoMFTI8wqEUu)
+<img src="img/5/5_3/5_3_d/4.png" width="640"/>
 
 6. Press the “Retrieve” button. The created query gets included into the “Query” field, and the messages in the table are sorted accordingly.
 
 Example: It’s required to filter messages by Add Order (**NOTE!:** the message name should be written without spaces as a dictionary or script). The following rule can be used:
 
-![](https://lh3.googleusercontent.com/DycXlHCTf4J0crIDDkuqVjQuymfb0sQMwSJCJyREOGqnJcBGszvPgGoH1cCazIfDQALuLDILednX)
+<img src="img/5/5_3/5_3_d/5.png" width="640"/>
 
 Then, it’s required to filter AddOrder messages from the User1 service. To achieve that, add a new rule with the following rule using operation AND:
 
-![](https://lh3.googleusercontent.com/yFy63jo5ZhM5alS7NZm6LHgZd6DpwdliBjGYBgithRGnRSKWnjwTKwxnndS9rXhB7YlASc-LRZzI)
+<img src="img/5/5_3/5_3_d/6.png" width="640"/>
 
 After “Retrieve” is pressed, the messages are filtered by the following query: msg_name = 'AddOrder' AND from_service = 'User1'.
 
 ### 5.4 Download Page
 
-![enter image description here](https://lh3.googleusercontent.com/QBKfcECNw2mDv4TUcBzy1ZC8ce_8LGsOll67szOybIvTTnbr4vFDWb_IojpqMBe7kq_nuzWV3xeB)
+<img src="img/5/5_4/1.png" width="660"/>
 
 All folders that exist on the local disk  under <Deployed Tomcat<Deployed Tomcat>>/webapps/sfgui/  are listed here and can be accessed from the Sailfish  web GUI. The path to the folder can be specified in the “Path” field.
 
-![enter image description here](https://lh3.googleusercontent.com/aZsCNFdfEONN2KOfQO6yQm2eKCMMgaPGxoa6CswT-s3QgjJNr1vnCt5jHhwHsqO6q4CkiAMuZG-R)
+<img src="img/5/5_4/2.png"/>
 
 Once the folder is selected, the top panel gets activated.
 
-![enter image description here](https://lh3.googleusercontent.com/6yjPWSEi9w9VkUK7Xo_1RyKvowJzlC74Du0VPfy8T5cpW330U_GvNiBPrzu4OMdPztZYf49c994A)
+<img src="img/5/5_4/3.png" width="660"/>
 
-You can navigate through folders by pressing <img src="https://lh3.googleusercontent.com/zBZFHdvhICwHQL7L62Cuz5pjVKBTLuzwy-1yClICwDlClp-Z_vI6x7ZjOSPpuhNqmaqL689_R227" width="150" height="35"/>  to open the folder and pressing <img src="https://lh3.googleusercontent.com/MOBf5vfNCnTmO0b4kVW0UbbU5V_Dize2kDZujF9InRgisH9eCqMDQsUvVuareB4lZ-G1p192MVkR" width="150" height="35"/> to go to the parent folder.
+You can navigate through folders by pressing <img src="img/5/5_4/4.png"/> to open the folder and pressing <img src="img/5/5_4/5.png"/> to go to the parent folder.
 
 It is also possible to get the folder size by selecting the folder and pressing “Get folder size”. The size will appear on the right side of the selected folder in the “Size” column.
 
-![](https://lh3.googleusercontent.com/2LLBs9InXgefluGpRwfixBZVYaHmQ_0pIK7UY9mTx2POTI6V__QtRkha-YKlAaMIlp2of1OZZNxx)
+<img src="img/5/5_4/6.png" width="660"/>
 
-You can download the selected folder as .ZIP by pressing <img src="https://lh3.googleusercontent.com/tnUn22ULUeSdJuLDCeGnxTFBH_Ul10HPs7H-Qe-iSq_TZ3Hm8zTy4oWtuZLh1sl28XFtQAbn3Umf" width="40" height="40"/> or download selected file by pressing <img src="https://lh3.googleusercontent.com/WGsG66us2hAZLj6R1zAGs7yaFJgJJNVoA_eZnXItptr2fZgRUzDHAUMbNXzh_Qo5b0-RZSmAiChW" width="40" height="40"/>. To show file content, press <img src="https://lh3.googleusercontent.com/h4yX1pOmzhl66AcHVhogYjRij0h-QTxYNOPRfmiKiLrfXJhMMeBdbcyRHfI9XQaH5pRA46X6it8y" width="40" height="40"/>.
+You can download the selected folder as .ZIP by pressing <img src="img/5/5_4/7.png" width="40"/> or download selected file by pressing <img src="img/5/5_4/8.png" width="40"/>. To show file content, press <img src="img/5/5_4/9.png" width="40"/>.
 
 Note: Logs of Sailfish  services can be found in ‘\logs\services\<environment name> path’.
 
@@ -141,11 +144,11 @@ The Sailfish ‘Dictionaries’ web page allows updating and changing the interf
 
 To load an existing dictionary, click on the dropdown menu in the top left corner and select the required dictionary. The right part of the page is dedicated to the fields, while the left part is dedicated to the messages.
 
-![](https://lh3.googleusercontent.com/WWED7wIuSrbKaEpj0A_x3XVMEga4BQ8k57d9bgeCntV-uKJUWxkhABLsqgdG193StXm-pzp0Ebkg)
+<img src="img/5/5_5/5_5_a.png" width="660"/>
 
 The user can search for a certain value, update it and add it to any message, e.g., select any field, on the right part of the page. Expand the attributes and values of the field by clicking on the left button.
 
-![](https://lh3.googleusercontent.com/Yb-UodhNwoyF0xAnSNzMlHaHM01meC_XAk3IQLLoz3IpwEnww87c0Tr9h2AuUq75DIHT2pFdpHYd)
+<img src="img/5/5_5/5_5_b.png" width="660"/>
 
 Then, the user can update, add or delete them. After that, you can select the message on the left part of the page, where the updated or the added field should be included.
 
@@ -153,15 +156,15 @@ The user can update messages as well. A new dictionary can be created using one 
 
 #### 5.5.1 Dictionary Creation Using Sailfish GUI
 
-1. Close the dictionary if any existing one is already loaded by clicking on ![](https://lh3.googleusercontent.com/ifohJQSqQXg8iVLof6gFJdRpkomP_yR5aZILMS5t5yihWDeK67sNbxhFHLLj4s0hUU-3SyDn0Jpw) in the top right corner.
+1. Close the dictionary if any existing one is already loaded by clicking on <img src="img/5/5_5/5_5_1/1.png"/> in the top right corner.
 
 2. Click on the “New” button.
 
-<img src="https://lh3.googleusercontent.com/eU7dFwzgDVxpLPvE-8jKhdHefa0lHucdj_ZEyOAZ31IKH5XT9wfibCbCJiwoMrzQFrRq956plRfJ" width="225" height="200"/>
+<img src="img/5/5_5/5_5_1/2.png" width="225"/>
 
 Empty fields and messages areas are added as follows:
 
-![](https://lh3.googleusercontent.com/lLHLZ5ypgCTnp3cx2qBi8rwgg0zxslQePPtslbkt_I0dwhmWUULvGW4JbRjnvxdzvO9w-fTiMf9G)
+<img src="img/5/5_5/5_5_1/3.png"/>
 
 3. Add messages in the left part of the page as per the interface specification documents.
 
@@ -169,15 +172,15 @@ a) To add a message, click on “Add message”. In the window that pops up, spe
 
 Example:
 
-![](https://lh3.googleusercontent.com/W3O81foo5WJ1NKBzM_Kn0l_qtR1aoAz2zl7ShEvtL9T6qEEPBPbVPH7Ob31deGbXMTVcbuaxB0ho)
+<img src="img/5/5_5/5_5_1/4.png"/>
 
-b) Expand the message by clicking on the left button and add attributes to the message (if required) by clicking on ![](https://lh3.googleusercontent.com/fISW1m--r0R15nq5nTGF8TLWn-9GUXp2z9tAGMeetucmgyVR-Q-0d831ukdAZUS0G7e9wYvh_VdF) near the Attributes:
+b) Expand the message by clicking on the left button and add attributes to the message (if required) by clicking on <img src="img/5/5_5/5_5_1/5.png"/> near the Attributes:
 
-![](https://lh3.googleusercontent.com/YlXvI2Ar7VR0vtQjdOGr8jxLFVKMcD9OTZFmGWGWBh9ADRbs6G1M9cj5e3UpiVYyVMIHAvh5am3W)
+<img src="img/5/5_5/5_5_1/6.png"/>
 
 c) In the window that pops up, all fields are mandatory:
 
-<img src="https://lh3.googleusercontent.com/FoRdPvmfAR59e4cNhxXiGvMiTzVHwTewCPE1gtQcgpwELDRtBjdsRvL8YiJb4bl_barWuwxuCcrj" width="300" height="140"/>
+<img src="img/5/5_5/5_5_1/7.png" width="300"/>
 
 Where
 
@@ -193,7 +196,7 @@ There are 2 ways to add a field to a message:
 
 a) click on “Add field” in the right part of the page to add a new field.
 
-<img src="https://lh3.googleusercontent.com/7-K6_d1YDKcOeEG3fKKsPyfyyQLU1b6p19BC1GlyP4h7X7Qcf6stTgug-0ft0Sg3-KEcyqQG3dpb" width="320" height="215"/>
+<img src="img/5/5_5/5_5_1/8.png" width="320"/>
 
 The following fields should be populated in the window that pops up:
 
@@ -206,37 +209,37 @@ b) After populating the fields, press “OK”. The field is added to the fields
 
 Example:
 
-![](https://lh3.googleusercontent.com/AIqP1evuHr5Q5jNTWKRHrdxTjOf1k_IUAu5YgAwy2mn8_OOQ-8saqVs_NLm5oMgqYKgyKX4HtC1e)
+<img src="img/5/5_5/5_5_1/9.png"/>
 
-c) Expand the field by clicking on the left button and add attributes and values to the field (if required) by clicking on ![](https://lh3.googleusercontent.com/rBsJto7bpMlpe3XOndyr02rsaUsJwUQsO9LyjKzhfGbGdWoPlOXb8CPD8F_WpX1--O_1U9Ke8NO8) near the Attributes and ![](https://lh3.googleusercontent.com/rBsJto7bpMlpe3XOndyr02rsaUsJwUQsO9LyjKzhfGbGdWoPlOXb8CPD8F_WpX1--O_1U9Ke8NO8) near the Values.
+c) Expand the field by clicking on the left button and add attributes and values to the field (if required) by clicking on <img src="img/5/5_5/5_5_1/10.png"/> near the Attributes and <img src="img/5/5_5/5_5_1/10.png"/> near the Values.
 
-![](https://lh3.googleusercontent.com/MNLbEMhXuOFlEXT-GWgU_s3naf90LS7pgGM1FGSvivjTF5TsFXlYTR5Po6nhTbJg9c13tcy2R1X7)
+<img src="img/5/5_5/5_5_1/11.png"/>
 
 In the window that pops up, all the fields are mandatory and should be specified as described above.
 
 d) Include all the required fields listed in the left part of the page into the messages.
 
-e) Select a field from the right part of the page and a message from the left part of the page, where it’s required to add the field, and press  <img src="https://lh3.googleusercontent.com/6BP_EiyIm9jrOREEcpMV5iU-Qt3hOV_ErU9UCPzzyfogzXcHQrpPnnYIXctk6cZLiBSvM-KckVgB" width="30" height="30"/>:
+e) Select a field from the right part of the page and a message from the left part of the page, where it’s required to add the field, and press <img src="img/5/5_5/5_5_1/12.png" width="30"/>:
 
-![](https://lh3.googleusercontent.com/-tjcVvvdamw2aOKqjLBrmb5Gz8W7UlaxsJyeVFaW8Ew0JLW2SiafpBG2DANwsGPomI-CdYY4Yxjd)
+<img src="img/5/5_5/5_5_1/13.png" width="660"/>
 
 f) Populate the fields in the window that pops up (if required) and press “OK”.
 
-<img src="https://lh3.googleusercontent.com/eyk5cghsUyt5vWAkDK9VBrRvWifDxndVlskw6Q8dRE6LZg6UHPzLdGOGD6ohpCVQY_v8taPeqmK7" width="400" height="280"/>
+<img src="img/5/5_5/5_5_1/14.png" width="400"/>
 
 The field gets added to the message as a reference field:
 
-![](https://lh3.googleusercontent.com/gdUC4csK2aaaAiMR1t400S-Ef3WzoHD2f_OTKekjl48U_29lTLVeUc460524HTl9bRErNWWyIeXY)
+<img src="img/5/5_5/5_5_1/15.png"/>
 
-g) Expand the field by clicking on the left button and add attributes (if required) by clicking on ![](https://lh3.googleusercontent.com/4UiZ_6Z8KhDHIErrGglWV1AOoykKeTkHOYQkL_fQlKs2tnL-B4qUabKtMRshpmiEzGfPjhiCF9y3) near the Attributes (**NOTE!:** all fields are mandatory in the pop-up window, as described above).
+g) Expand the field by clicking on the left button and add attributes (if required) by clicking on <img src="img/5/5_5/5_5_1/10.png"/> near the Attributes (**NOTE!:** all fields are mandatory in the pop-up window, as described above).
 
-![](https://lh3.googleusercontent.com/bjTrdrHho5bfXX3qhFa6nLRi9kvgRQJ7OP88UncOK9CSwPgpJNVWAg1z_hAGWBnZM75o2hRbLsFn)
+<img src="img/5/5_5/5_5_1/16.png"/ width="640">
 
 2) The second way is adding a field straight into a message. To achieve that, perform the following actions:
 
 a) Select the message and click on “Add field”.
 
-![](https://lh3.googleusercontent.com/C8pb9ctDcK7KJN9XBg-HLqJ2D-mSm_tKLJuWjEp-d0aXCvt4n8rqGfVmil3Mu6KUMG9pbXOjPqWC)
+<img src="img/5/5_5/5_5_1/17.png" width="640"/>
 
 b) The following fields should be populated in the window that appears:
 
@@ -247,7 +250,7 @@ b) The following fields should be populated in the window that appears:
  - Type – this is a mandatory field if Reference field is not present; this is a data type which can be kept in the field;
  - Reference – this is an optional field, a prototype of the field from the right part of the page, from which JavaType, Attributes and Values are inherited.
 
-<img src="https://lh3.googleusercontent.com/nZEvmrTNcdtjT5quL2IPyixhT7BsfAP__InTeEqv9Gl1cnL51GrioLhxLEWBsNLqk53YtyFsqMce" width="400" height="300"/>
+<img src="img/5/5_5/5_5_1/18.png" width="400"/>
 
 c) Then, add all required attributes to the field as described above.
 
@@ -262,7 +265,7 @@ c) Then, add all required attributes to the field as described above.
 
 **NOTE!:** The name of the dictionary should be unique.
 
-The new dictionary will be available right after it has been created. If a user is updating the existing one, it is enough to clean the cache by pressing <img src="https://lh3.googleusercontent.com/evpI4SjAfRge36ywiZk4_eETOYICH09G5xiu1ELaDCKq4jlfBFZthToJQZr2WPDSvr104fKbXKE5" width="100" height="40"/> in the same browser tab where the dictionary editor is opened to ensure the dictionary works properly.
+The new dictionary will be available right after it has been created. If a user is updating the existing one, it is enough to clean the cache by pressing <img src="img/5/5_5/5_5_1/19.png" width="100"/> in the same browser tab where the dictionary editor is opened to ensure the dictionary works properly.
 
 #### 5.5.2 Dictionary validation
 
@@ -270,7 +273,7 @@ To validate the dictionary to make sure it matches the service that the dictiona
 
 1. Choose a validator which matches the service the dictionary is used for:
 
-<img src="https://lh3.googleusercontent.com/mvZlzNSjnVeRIl9_1dve01vjqiGmFpoHeQo4a_T7IFxm47SYAhmsyNofth6voPLDgFX2Is_LTFzG" width="220" height="280"/>
+<img src="img/5/5_5/5_5_2.png"/ width="220">
 
 2. After selecting a validator, a dictionary will be checked with the validator right away. A pop-up message appears, displaying errors, if there are any.
 
@@ -306,7 +309,7 @@ d) To add a new message/field, click on “Add message/field” and refer to the
 4. Clean the cache on the browser tab where the dictionary editor is opened to ensure the dictionary works properly.
 
 ### 5.6 Help Page
-![](https://lh3.googleusercontent.com/jWeTF9jupECV6JW8TdAVCTVbYCq8b9gvS9c3i3pus_r5RDesaL9Y3wwmszvq6ubcJ-c2R9Fha-Vz)
+<img src="img/5/5_6/1.png" width="660"/>
 
 The search form with searching options and plugins installed is displayed in the left part of the window. Each plugin contains the following units:
 
@@ -316,11 +319,11 @@ The search form with searching options and plugins installed is displayed in the
  - Languages – the supported matrix languages;
  - Matrix providers – the implemented methods of loading matrices to Sailfish.
 
-![](https://lh3.googleusercontent.com/Oks3n8uUwt4jl0sGH9kfTAAnrILmlL5OuFB4HJbCHbFSzMpXYxpkGyMA0wyqabU_X_0gqMPwNp5N)
+<img src="img/5/5_6/2.png"/>
 
 You can find help on the Actions, the group types of which are listed below:
 
-![](https://lh3.googleusercontent.com/tO_I9brd3luC4Xmq3Hgz4uZ6BINjV1qNlrIqQdCJbe0aabWBbweQvYt3GYJGsdcFGey3gl2djEL7)
+<img src="img/5/5_6/3.png"/>
 
  - Common Actions – a set of basic actions for performing simple tasks;
  - Fake Actions – actions that emulate receiving fake messages; these actions are used in automated testing;
@@ -329,41 +332,41 @@ You can find help on the Actions, the group types of which are listed below:
 
 By pressing each of the Actions, you will see the method information and other details in the right part of the window.
 
-![](https://lh3.googleusercontent.com/nR2RFqljKzs7OWoP4X9pFMMNpVMQGu1wqYH33ZqVEdcvzqJwX9ZPRBUQ_npdlqfg6rztEM2ZkyC9)
+<img src="img/5/5_6/4.png" width="660"/>
 
 On the Sailfish Help page you can also find tips on how to use Date, Math and other Utils.
 
-![](https://lh3.googleusercontent.com/mkLjteR5fRMNIUde4DR5GNi4EnYYKMyxQL9hlj4bbCB3O3nVVVTopwavfEiommRwCqWnQCHc82aB)
+<img src="img/5/5_6/5.png" width="660"/>
 
 The implemented dictionaries are listed as follows:
 
-![](https://lh3.googleusercontent.com/yAm2kUDZcmM_j-t_tvoAnRAhsvSYyzfajkT3jPZKlepcDrshzaO5qwLad-lmENQmpQ8fzuzeQbX8)
+<img src="img/5/5_6/6.png"/>
 
 By selecting the dictionary and the message, it is possible to see Help on each of the fields.
 
 Example of Help on a MessageType Field:
 
-![](https://lh3.googleusercontent.com/OU5LKHIiFzycnDZDuGZSefUJae8pl_ETHAZQ9ZR3Kum0xpgBnYSz93zLrwBLSCS1VxuCGfpBJwfs)
+<img src="img/5/5_6/7.png" width="660"/>
 
-Clicking on a particular field gives the option to Copy to clipboard by clicking on <img src="https://lh3.googleusercontent.com/KqfYjPNKtQ85zKzGEVNLCC8_TA_ckE8tQSfVHe1sdBKfXyASV3ufQr_1-m5Qkns6KuLQM60Wpguk" width="200" height="73"/> and the option to Set custom header by clicking on <img src="https://lh3.googleusercontent.com/PAwSblNyUD41LEHbEvtHciqnNDSPxatBdWdlwuzMe79tBcWM0d7P4-aM3nWePOAcIMdbWKrCez3A" width="180" height="75"/> in the top right part of the window.
+Clicking on a particular field gives the option to Copy to clipboard by clicking on <img src="img/5/5_6/8.png" width="200"/> and the option to Set custom header by clicking on <img src="img/5/5_6/9.png" width="180"/> in the top right part of the window.
 
-Alternatively, you can type the name of the action/message in the <img src="https://lh3.googleusercontent.com/oTdWRq1GxBrH4Fc9KL6_jPoV4Nv0T_SvzgsDCX3lVfVz2iwm9H2Jj_pp-de9h6XhrPp7lrHHe8zt" width="425" height="55"/> field in the top left part of the window to get a help window on it.
+Alternatively, you can type the name of the action/message in the <img src="img/5/5_6/10.png" width="425"/> field in the top left part of the window to get a help window on it.
 
-By clicking on <img src="https://lh3.googleusercontent.com/qbgrlhkPaQVjvOAAVLkrCwmayGXplwHrMK1I1jVwe3ECqXSb8H38K05efApDuUW4EXkXA8PapxNL" width="30" height="30"/> you can choose the search parameters.
+By clicking on <img src="img/5/5_6/11.png" width="30"/> you can choose the search parameters.
 
-<img src="https://lh3.googleusercontent.com/Hdyq3nMywl6pHc82JBvNgnDvHHjMdE14SPJvvjAgmEzjiCjL878hYNeckrJy0bfFVcCzHLdbc1Yk" width="430" height="156"/>
+<img src="img/5/5_6/12.png" width="430"/>
 
 Example:
 
-![](https://lh3.googleusercontent.com/plGAJfAZnrlym2FW3jdiwkMPg-_yyX6imHggJmvzDtYOE90ewl8VWy493CFAkYfBUU4DuvP3dY7o)
+<img src="img/5/5_6/13.png" width="660"/>
 
 The list of implemented Services can be found in the left part of the Plugins window as well. By clicking on each of them, you can see the Service information.
 
-<img src="https://lh3.googleusercontent.com/CsNkR3uRsCysOpaYWVu022MUesvPaThAZWJOxmCed1jFucK0U3tYsxpymOeKiwwqz-TUV0T5ihsg" width="210" height="180"/> 
+<img src="img/5/5_6/14.png" width="180"/>
 
 There is also Help on Languages and Matrix providers.
 
-<img src="https://lh3.googleusercontent.com/Ff6PgvbXMoUH82Cc4l6uCy-fgSLwrGg1soJQk0bsIwugEa_OT7IapRDMJss268IGnwAmVQusZrvy" width="178" height="100"/> 
+<img src="img/5/5_6/15.png" width="178"/>
 
 ### 5.7 Configuration Page
 
@@ -386,7 +389,7 @@ The “Configuration” tab contains the following sections:
 
 Navigating to the Configuration Page, first the Update Version tab with the relevant information will appear. Here, the list of Sailfish components can be observed.
 
-![](https://lh3.googleusercontent.com/c1OjfYvMoXliZtzfLQ3o4dC_ZmqZmEYA2bPzdr6MITWh9lv6U9yuiljKCnzXVQEfiwGo3UUtbZOA)
+<img src="img/5/5_7/5_7_1.png" width="660"/>
 
 #### 5.7.2 Database
 
@@ -394,7 +397,7 @@ In the Database tab you can find the current status of the Database to which Sai
 
 These settings are used for HDD storage of the db type which is configured on Workspace -> Storage Type.
 
-![](https://lh3.googleusercontent.com/FRg3T6RNghscK5nClLeHio-Yqg2rV9DAUnGDkVTBDZ9DUu12amJJ2mVO3WSrE2lnHFDy0Qwnrn6o)
+<img src="img/5/5_7/5_7_2.png" width="660"/>
 
 Note: Only one Database can be connected to Sailfish.
 
@@ -402,23 +405,23 @@ Note: Only one Database can be connected to Sailfish.
 
 In the Logging tab, the Log configuration can be changed.
 
-![](https://lh3.googleusercontent.com/-1OCFALmJRazEP3TlF_x3Rq-cngNp-CUaMWSdsqZ-h80tLtavM30mx_dR7IylnDwappzlyYmTOvT)
+<img src="img/5/5_7/5_7_3/1.png" width="660"/>
 
-You can enable individual appenders for services by ticking the corresponding checkbox <img src="https://lh3.googleusercontent.com/Tug4BP1bj_kWOVwKj_5-IQ_60nLKB_hcUwEmhwboUESIZ2Oeu0xXpWBib0iJSIVOP6pL-ZjCgkm9" width="300" height="42"/>.
+You can enable individual appenders for services by ticking the corresponding checkbox <img src="img/5/5_7/5_7_3/2.png" width="300"/>.
 
 In the drop-down menu, it is possible to select the Individual appenders threshold.
 
-<img src="https://lh3.googleusercontent.com/8jv9waIKXe7RliSkRGR_nrg8IXXlgdPDzsKvoROAM9EDFZFB6iPVYJz6V-DFHW4JHYfgnaB933bd" width="331" height="250"/>
+<img src="img/5/5_7/5_7_3/3.png" width="330"/>
 
 In the Loggers tab, you can either configure the logging level for all loggers at once in the corresponding drop-down menu or change this setting for each of the Logger.
 
-![](https://lh3.googleusercontent.com/uIkKWFwyChkpSLaXhyrgMjvZp-sx449ltHijGSYp3FhP1OWeicjwkSCWfG4lo7FXHLw1gzA5nEvS)
+<img src="img/5/5_7/5_7_3/4.png"/>
 
 By navigating to the “As text” tab, you can see the same settings displayed in the text manner.  
 
-![](https://lh3.googleusercontent.com/oGb3tocS2i6qlXW6MORmKk0Z972CXgLk4PJRLAi_Ft8MwHaedWsC0NHr7OvYCjsQjaivCJ7Uv3Lu)
+<img src="img/5/5_7/5_7_3/5.png" width="660"/>
 
-You can either Apply <img src="https://lh3.googleusercontent.com/omKE8ox2gIKm5oQ4ggjprDhJOOvi2IgDbb2B_QETJBsQafaUFz99DHp4JWNNeXtXow9dIEM-zGQ3" width="140" height="45"/> or restore the settings <img src="https://lh3.googleusercontent.com/wFeV9xtiB5QQ4HLSHkj5vAUTqawOUQ0Y_wJ3Bl5AfBJkpb8gmITt2MFxIrqYamf2XHX1OQMP-5aG" width="150" height="42"/> after making the changes.
+You can either Apply <img src="img/5/5_7/5_7_3/6.png" width="140"/> or restore the settings <img src="img/5/5_7/5_7_3/7.png" width="150"/> after making the changes.
 
 #### 5.7.4 Workspace
 
@@ -426,7 +429,7 @@ Sailfish workspaces allow you to keep the main Sailfish distribution, user confi
 
 The environment settings which can be changed are displayed below:
 
-![](https://lh3.googleusercontent.com/0OX1-JC3KziJPjasXZsDcF5ff7vJik6jUJsItE-mBOcGG34GOTJNUO0cPWtLZbx17hwK4gHjzJGd)
+<img src="img/5/5_7/5_7_4.png" width="660"/>
 
  - **Notification If Services Not Started** – is used to notify the user, before matrix execution is started, if the services specified in the test script are not started.
 
@@ -507,11 +510,11 @@ FAILED_FIELDS – similar messages will be displayed in the report sorted by the
 
 By selecting the Priority from the drop-down menu, it is possible to see all the related events.
 
-<img src="https://lh3.googleusercontent.com/X3GEV4gm4qi_fvDCNKOyZYTj7BINflzXcMiaXqt3mVKXBmullhE9SPznkBhz1COOGnF9J1QHKQUp" width="180" height="206"/>
+<img src="img/5/5_7/5_7_5/1.png" width="180"/>
 
 The messages will be displayed in the right part of the window.
 
-![](https://lh3.googleusercontent.com/KpeEHVsRXnKJfhE_Xgh16WtrQjoidQiUTPwArZyk0YC94bamuFom4pS41u6vsMPQwPv23ZjjkSKr)
+<img src="img/5/5_7/5_7_5/2.png" width="660"/>
 
 #### 5.7.6 Statistics DB
 
@@ -530,19 +533,19 @@ If the user tries to connect to a newly created DB or a DB with the schema versi
 
 The user will need to migrate the newly created DB.
 
-![](https://lh3.googleusercontent.com/8xwh9HohpPyBakHh9Mr8k6IsL0XlWTav13Wbu4WAOpyF7-jGT-MzJKOQ19cz9qyN5W5g39Q_TemU)
+<img src="img/5/5_7/5_7_6/1.png" width="660"/>
 
 Then, the user can change the Statistics database setup on the Sailfish Configuration page in the Statistics DB section.
 
-![](https://lh3.googleusercontent.com/aiwDkQ60jGOgEPUzSIUKeThtX8jArUJCFdp2KcfWS8RRVtUY16v_CK-l9rrwb78w184HO1QKVuam)
+<img src="img/5/5_7/5_7_6/2.png" width="660"/>
 
 Check the "Store matrix execution statistics in statistics DB" and press “Apply”.
 
-<img src="https://lh3.googleusercontent.com/sW5_3KnJ_bZwEPGNvjxAJLZVlkQ1O9WYPmWYFR_7hQeNx4by0yBkQHMravmlSkXBqS9jtnLGewks" width="374" height="49"/>
+<img src="img/5/5_7/5_7_6/3.png" width="374"/>
 
 You can also remove all the messages and service events by pressing the ‘Clean’ button.
 
-<img src="https://lh3.googleusercontent.com/LrIAuzRYG3LCDQFwNfeJDYLHF_myzKjf5s4peFgQoY1WgHc8Nq0o8-ryw4oJw_ZCJT7DsGumjG9U" width="300" height="122"/>
+<img src="img/5/5_7/5_7_6/4.png" width="300"/>
 
 **NOTE!:** Several Sailfish instances on different hosts can be configured to use the same statistics database. Thus, all statistics from all configured hosts will be aggregated in the same database and can be retrieved from different hosts.
 
@@ -552,7 +555,7 @@ Flight Recorder is used for profiling recording (how many files have been run, h
 
 Note: Flight Recorder is currently being incubated.
 
-![](https://lh3.googleusercontent.com/2CB57NU7PjzbfgUnzlg9tDeeboKAL8eCzvBPOfuvwRlNTydrbZNEXapcLBfZ1Hpblj1XcoXIjBgF)
+<img src="img/5/5_7/5_7_7.png" width="660"/>
 
 #### 5.7.8 NetDumper
 
@@ -562,7 +565,7 @@ NetDumper has to be connected to a specific REST API instrument which is integra
 
 Note: NetDumper is currently being incubated.
 
-![](https://lh3.googleusercontent.com/caRuYFM5zJqz9Hal1u96QF9oEYaLLPvQ5ms_l8SLrBEJ5Hw0VlWQcQLglQjS4T10SW4O03Hp1_Ao)
+<img src="img/5/5_7/5_7_8.png" width="660"/>
 
 #### 5.7.9 Machine Learning
 
@@ -574,13 +577,13 @@ Ready to receive the training data functionality – is used for collecting the 
 
 The status of ExtensionML shows if the plugin is integrated into Sailfish.
 
-![](https://lh3.googleusercontent.com/K9wSlhMfiq_jnKaOCL0MKC6dbm07fbz2BNvFjNH4U1If0r1BfJyM2dv2NGr1KbGeU2Zxm8aCwlc7)
+<img src="img/5/5_7/5_7_9.png" width="660"/>
 
 By pressing Download ML dump, a .zip archive with training data will be downloaded.
 
 #### 5.7.10 Email Notification
 
-On the Sailfish Configuration page in the EMail Notification section it is possible to enable Email Service by ticking <img src="https://lh3.googleusercontent.com/vZKKGP9qE6ctNPtEdxhmlAvqGO-rUWSO9_NNIr1-ykGfVXkIj66_bScvV5XJ56KyJLHmOs3NuLyT" width="180" height="50"/> checkbox and change the email settings.
+On the Sailfish Configuration page in the EMail Notification section it is possible to enable Email Service by ticking <img src="img/5/5_7/5_7_10/1.png"/> checkbox and change the email settings.
 
 Email Notification functionality is used for configuration of sending notifications with the execution results to the user’s email.
 
@@ -588,23 +591,23 @@ Email Notification functionality is used for configuration of sending notificati
 
 Example of Email Notification setup is shown below:
 
-![](https://lh3.googleusercontent.com/ckpmu9Y1QR81yI62PowpVDH1SULxXH-k1W3iOw3NlqGnuWU-6MyiGmsGs6DKoOn4nqaON8qA3QD_)
+<img src="img/5/5_7/5_7_10/2.png" width="660"/>
 
 2. Then, the Big Button notification should be set up.
 
 Example is shown below:
 
-![](https://lh3.googleusercontent.com/hpODK-yP8dBAqGqZv8wAoBQF4XqV4sN7UmT0UHtvfA0i_7OEbPmEVEgtlST11sXCETvFY9tocKq1)
+<img src="img/5/5_7/5_7_10/3.png" width="660"/>
 
 3. In Big Button config, the “send_email” action should be specified in the “execute_on_passed” and/or “execute_on_failed” and/or “execute_on_conditionally_passed” columns.
 
 Example:
 
-![](https://lh3.googleusercontent.com/w0ZZs3ItODGKR6hDQkYa1xjrREFGMd7TRd7ASkWTGEEl4XbXAqYi8jdWIb7vvGmujrak3YiGfhra)
+<img src="img/5/5_7/5_7_10/4.png" width="660"/>
 
 4. After running the Big Button config, you will receive the notification.
 
-![](https://lh3.googleusercontent.com/xWtjHZWwIW-maJs9c15zNGZgbDxDYxy7VSNDPyWRNllIjIF9-P0TAJb6HCdcaG69TAO6ZEeeLWc8)
+<img src="img/5/5_7/5_7_10/5.png" width="560"/>
 
 #### 5.7.11 Cleanup
 
@@ -612,19 +615,19 @@ Cleanup can be performed in the Cleanup tab on the Sailfish Configuration page.
 
 First, select day/time from which the cleanup should be performed.
 
-<img src="https://lh3.googleusercontent.com/1hQFnJO7ryzpD_piXM83k6DNgTQKUbMYkLhwu5r28-gM_bGH9kH0tRMbLCQ3HoafiIqNckjyV0tQ" width="400" height="350"/>
+<img src="img/5/5_7/5_7_11/1.png" width="400"/>
 
 Then, tick the corresponding checkboxes depending on whether you need to clean the reports, matrices, etc.
 
-<img src="https://lh3.googleusercontent.com/YXW8mso39i19ThtF8QXvpi_wY4dldJ_mGSt6fbaDBSY84YxwC1MdyVNqnTT8TFZSmcG4Osjmf4JQ" width="480" height="440"/>
+<img src="img/5/5_7/5_7_11/2.png" width="480"/>
 
-Once ticked, press <img src="https://lh3.googleusercontent.com/pQQikeG5Ie2LjNM-XaTyibEJfmzWjjsZsZOPL3yPz0ByqQIRqETUy9vXUa_2UlVIAd49YBUIgT-v" width="150" height="88"/> button to perform the cleanup.
+Once ticked, press <img src="img/5/5_7/5_7_11/3.png" width="150"/> button to perform the cleanup.
 
 #### 5.7.12 Big Button
 
 Using Big Button, the user can run several matrices on different instances of Sailfish, which are connected, and obtain execution reports on the main one.
 
-![](https://lh3.googleusercontent.com/RW65x81t2rfQ49uI06z-MVbHjBgX1NcqFklumxjI0O5DIHeNfRE-EyzKstex6TKyWD9gCFOZVLWs)
+<img src="img/5/5_7/5_7_12.png" width="660"/>
 
 ### 5.8 Big Button Page
 
@@ -632,7 +635,7 @@ This is the page for automated execution of a structured test library.
 
 Big Button functionality allows the user to run several matrices on different instances of Sailfish connected between each other and obtain execution reports on the main instance of Sailfish.
 
-![](https://lh3.googleusercontent.com/lQa-d5tLYMWKQ17dEw-UerO7UcHmO6LqAaJ-xJR5l9WgfIXPmqQAVdhL1eZdQHKaaHK0A05AoT7p)
+<img src="img/5/5_8/1.png" width="660"/>
 
 For working with BB the user will need:
 
@@ -649,25 +652,25 @@ Main possibilities when working with BB are the following:
 
 First, the user should load the configuration file from the local machine and, then, press Submit button.
 
-![](https://lh3.googleusercontent.com/96Xqms1mOb_2fmsI-1ZFQrigPdfrgXduPKGVMNYqNuEEZYDO-7wLKcRrvGOD5Hc4GPg3twMtM1WA)
+<img src="img/5/5_8/2.png" width="300"/>
 
 Then, the user can proceed with the execution of the script by pressing Start.
 
-![](https://lh3.googleusercontent.com/RYtg3z1aaqGJltPy6jEWnEh8gYsb0YbEO8GQ5uGVjjb0Yt0CdrISot9vZIYq-kDJ5ETmUAkG4Lwo)
+<img src="img/5/5_8/3.png" width="660"/>
 
 After the Start action is chosen and before the execution starts, a dialog is offered to the user requesting (optionally) to clean old data such as Sailfish logs, BB execution reports, etc.
 
 Note: In case the user presses the Never button, once the corresponding setting in the Big Button tab in Sailfish is changed, the pop-up window with pre-run cleanup option will be shown again.
 
-![](https://lh3.googleusercontent.com/Ltbq_DqdEp2z6mubKIb7vPu3BE1wSb4nbruMr5zwGNdVukuUdeq35bQjViBdQyxZWpreqgGnssAf)
+<img src="img/5/5_8/4.png" width="400"/>
 
 The process of running the BB test script will look as below:
 
-![](https://lh3.googleusercontent.com/9uQQ2wsOES3oebISJEd7_YiRCp-eMSFw6SnTRK_qk5e9V8eCfppAR06Ex9PgWU6XMMldia13dxpA)
+<img src="img/5/5_8/5.png" width="660"/>
 
 Once the execution is done the Big Button execution status and the results can be observed.
 
-![](https://lh3.googleusercontent.com/DkWLv8q3xZZ3eIBwYWn-UxoFCsbu4UP1PEuYJiG9JmuGHBG08WYTSFX_C-wZntiQ1LriDqFtS3MO)
+<img src="img/5/5_8/6.png" width="660"/>
 
 After execution, a high-level summary report is available for download in .csv format with the following information:
 
@@ -681,13 +684,12 @@ After execution, a high-level summary report is available for download in .csv f
 
 · The number of failed test cases per a script.
 
-![](https://lh3.googleusercontent.com/s9n8D_Cg67OIdwsUwLKsnGIIcXXFvDrM3njUCC9RGsgcr9gJG5MfHVTPvqg-5Dd22MfVb2jxg4Fq)
+<img src="img/5/5_8/7.png" width="660"/>
 
 You can download the report with the results by pressing Download Report on the left part of the window:
 
-![](https://lh3.googleusercontent.com/ROFMobauZV2-Tn6XUbvFq4ULwR7G0qt1bexVB51RvFMoXYp81BV-wWgAGmaV767Da9Kl6BHpfVty)
+<img src="img/5/5_8/8.png" width="660"/>
 
 The results will be shown in the .csv file as below:
 
-![](https://lh3.googleusercontent.com/JUiNFhZvvzSiJSxC5ZQ-u8G3vRA81m2sxW2k-30O44yEhqmpBLBiEqdNq6waN7UjKOW2f_bahxxX)
-
+<img src="img/5/5_8/9.png" width="660"/>
