@@ -18,7 +18,7 @@ On the Test Script page, the report on the Sailfish ‘Test scripts’ tab is hi
 -   Yellow if the script was EXECUTED but has some failed cases;
 -   Green if the script was EXECUTED, and all the test cases passed or conditionally passed.
 
-![](https://lh3.googleusercontent.com/fenVaUm2ZOyRAGaFjFD1WQtXY85hZmhbs8o5oRct3_qZ3p3NER5-NGMcTfrH3HNAX0gpflJOndAW)
+<img src="img/9/9_a.png" width="660"/>
 
 The report can be downloaded as a .zip archive or opened on a new web page via the Report Link.
 
@@ -28,7 +28,7 @@ On the report page, there is a list of all test cases that are a part of the scr
 - Blue for passed test cases;
 - Yellow for conditionally passed test cases.
 
-![](https://lh3.googleusercontent.com/QZUkayw57uQJk8mwr6u-no0OLnxNRpiXfPnAGYKItXcsvARZVas80svaGTuVdDShMs-aXNVAMEdS)
+<img src="img/9/9_b.png" width="660"/>
 
 Left click on a row with a Test Case name. A detailed report will open with information as follows:
 
@@ -46,10 +46,10 @@ Left click on a row with a Test Action name. A detailed report will open with in
 3.  A table with Similar messages (for Receive or Retrieve action);
 4.  Tables with parameters of Similar messages with Expected and Actual values for each parameter (Highlighted with red if there is a discrepancy).
 
-![](https://lh3.googleusercontent.com/iuClVyswGf8YHOi8gea4-TbRw2hqtCkPY8rmnMl0ZLykeo9RrRCtPqkSV60uA6BX0iE6pn3nwEfm)
+<img src="img/9/9_c.png" width="660"/>
 
 For the failed receive action the Comparison table with Expected and Actual values will be displayed as below.
-![](https://lh3.googleusercontent.com/JKhAdGatymP6cVlqXN0RlgPJy9T4TNYXQBpGRbLH9h7xZm5u-kkrBnS0a7h403_HsFjPzwmIIKji)
+<img src="img/9/9_d.png" width="660"/>
 
 
 
