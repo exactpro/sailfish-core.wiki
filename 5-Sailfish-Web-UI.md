@@ -10,7 +10,7 @@ If there is a need to verify the same business scenario on another system – it
 
 A new service can be added by pressing the “Add” button:
 
-<img src="img/5/5_1/2.png"/>
+<img src="img/5/5_1/2.png" width="300"/>
 
 Service parameters also need to be specified. There are Required and Optional parameters. The Required parameters will be taken by Sailfish as key values.
 
@@ -70,7 +70,7 @@ The Messages tab allows the user to interact with the “Messages” table in th
  - The “Wizard” and “Query” fields are used to create HQL (Hibernate Query Language) queries (more information regarding HQL is available here: [http://docs.jboss.org/hibernate/orm/3.3/reference/en/html/queryhql.html](http://docs.jboss.org/hibernate/orm/3.3/reference/en/html/queryhql.html));
  - The “Limit” field is used to set the user’s query limit;
  - The “Columns” field (when clicked) provides a drop-down list with fields available for showing in UI;
-<img src="img/5/5_3/5_3_b.png"/>
+<img src="img/5/5_3/5_3_b.png" width="200"/>
 
  - The ‘Show/Hide raw messages’ button to the left of each message opens a raw message in Hex and a human-readable format.
 
@@ -122,13 +122,13 @@ After “Retrieve” is pressed, the messages are filtered by the following quer
 
 All folders that exist on the local disk  under <Deployed Tomcat<Deployed Tomcat>>/webapps/sfgui/  are listed here and can be accessed from the Sailfish  web GUI. The path to the folder can be specified in the “Path” field.
 
-<img src="img/5/5_4/2.png"/>
+<img src="img/5/5_4/2.png" width="300"/>
 
 Once the folder is selected, the top panel gets activated.
 
 <img src="img/5/5_4/3.png" width="660"/>
 
-You can navigate through folders by pressing <img src="img/5/5_4/4.png"/> to open the folder and pressing <img src="img/5/5_4/5.png"/> to go to the parent folder.
+You can navigate through folders by pressing <img src="img/5/5_4/4.png" width="190"/> to open the folder and pressing <img src="img/5/5_4/5.png" width="190"/> to go to the parent folder.
 
 It is also possible to get the folder size by selecting the folder and pressing “Get folder size”. The size will appear on the right side of the selected folder in the “Size” column.
 
@@ -172,11 +172,11 @@ a) To add a message, click on “Add message”. In the window that pops up, spe
 
 Example:
 
-<img src="img/5/5_5/5_5_1/4.png"/>
+<img src="img/5/5_5/5_5_1/4.png" width="400"/>
 
 b) Expand the message by clicking on the left button and add attributes to the message (if required) by clicking on <img src="img/5/5_5/5_5_1/5.png"/> near the Attributes:
 
-<img src="img/5/5_5/5_5_1/6.png"/>
+<img src="img/5/5_5/5_5_1/6.png" width="400"/>
 
 c) In the window that pops up, all fields are mandatory:
 
@@ -209,11 +209,11 @@ b) After populating the fields, press “OK”. The field is added to the fields
 
 Example:
 
-<img src="img/5/5_5/5_5_1/9.png"/>
+<img src="img/5/5_5/5_5_1/9.png" width="400"/>
 
 c) Expand the field by clicking on the left button and add attributes and values to the field (if required) by clicking on <img src="img/5/5_5/5_5_1/10.png"/> near the Attributes and <img src="img/5/5_5/5_5_1/10.png"/> near the Values.
 
-<img src="img/5/5_5/5_5_1/11.png"/>
+<img src="img/5/5_5/5_5_1/11.png" width="400"/>
 
 In the window that pops up, all the fields are mandatory and should be specified as described above.
 
@@ -229,7 +229,7 @@ f) Populate the fields in the window that pops up (if required) and press “OK�
 
 The field gets added to the message as a reference field:
 
-<img src="img/5/5_5/5_5_1/15.png"/>
+<img src="img/5/5_5/5_5_1/15.png" width="400"/>
 
 g) Expand the field by clicking on the left button and add attributes (if required) by clicking on <img src="img/5/5_5/5_5_1/10.png"/> near the Attributes (**NOTE!:** all fields are mandatory in the pop-up window, as described above).
 
@@ -319,11 +319,11 @@ The search form with searching options and plugins installed is displayed in the
  - Languages – the supported matrix languages;
  - Matrix providers – the implemented methods of loading matrices to Sailfish.
 
-<img src="img/5/5_6/2.png"/>
+<img src="img/5/5_6/2.png" width="250"/>
 
 You can find help on the Actions, the group types of which are listed below:
 
-<img src="img/5/5_6/3.png"/>
+<img src="img/5/5_6/3.png" width="150"/>
 
  - Common Actions – a set of basic actions for performing simple tasks;
  - Fake Actions – actions that emulate receiving fake messages; these actions are used in automated testing;
@@ -348,7 +348,7 @@ Example of Help on a MessageType Field:
 
 <img src="img/5/5_6/7.png" width="660"/>
 
-Clicking on a particular field gives the option to Copy to clipboard by clicking on <img src="img/5/5_6/8.png" width="200"/> and the option to Set custom header by clicking on <img src="img/5/5_6/9.png" width="180"/> in the top right part of the window.
+Clicking on a particular field gives the option to Copy to clipboard by clicking on <img src="img/5/5_6/8.png" width="170"/> and the option to Set custom header by clicking on <img src="img/5/5_6/9.png" width="150"/> in the top right part of the window.
 
 Alternatively, you can type the name of the action/message in the <img src="img/5/5_6/10.png" width="425"/> field in the top left part of the window to get a help window on it.
 
@@ -366,7 +366,7 @@ The list of implemented Services can be found in the left part of the Plugins wi
 
 There is also Help on Languages and Matrix providers.
 
-<img src="img/5/5_6/15.png" width="178"/>
+<img src="img/5/5_6/15.png" width="148"/>
 
 ### 5.7 Configuration Page
 
@@ -411,11 +411,11 @@ You can enable individual appenders for services by ticking the corresponding ch
 
 In the drop-down menu, it is possible to select the Individual appenders threshold.
 
-<img src="img/5/5_7/5_7_3/3.png" width="330"/>
+<img src="img/5/5_7/5_7_3/3.png" width="230"/>
 
 In the Loggers tab, you can either configure the logging level for all loggers at once in the corresponding drop-down menu or change this setting for each of the Logger.
 
-<img src="img/5/5_7/5_7_3/4.png"/>
+<img src="img/5/5_7/5_7_3/4.png" width="330"/>
 
 By navigating to the “As text” tab, you can see the same settings displayed in the text manner.  
 
@@ -510,7 +510,7 @@ FAILED_FIELDS – similar messages will be displayed in the report sorted by the
 
 By selecting the Priority from the drop-down menu, it is possible to see all the related events.
 
-<img src="img/5/5_7/5_7_5/1.png" width="180"/>
+<img src="img/5/5_7/5_7_5/1.png" width="150"/>
 
 The messages will be displayed in the right part of the window.
 
@@ -583,7 +583,7 @@ By pressing Download ML dump, a .zip archive with training data will be download
 
 #### 5.7.10 Email Notification
 
-On the Sailfish Configuration page in the EMail Notification section it is possible to enable Email Service by ticking <img src="img/5/5_7/5_7_10/1.png"/> checkbox and change the email settings.
+On the Sailfish Configuration page in the EMail Notification section it is possible to enable Email Service by ticking <img src="img/5/5_7/5_7_10/1.png" width="230"/> checkbox and change the email settings.
 
 Email Notification functionality is used for configuration of sending notifications with the execution results to the user’s email.
 
@@ -615,11 +615,11 @@ Cleanup can be performed in the Cleanup tab on the Sailfish Configuration page.
 
 First, select day/time from which the cleanup should be performed.
 
-<img src="img/5/5_7/5_7_11/1.png" width="400"/>
+<img src="img/5/5_7/5_7_11/1.png" width="200"/>
 
 Then, tick the corresponding checkboxes depending on whether you need to clean the reports, matrices, etc.
 
-<img src="img/5/5_7/5_7_11/2.png" width="480"/>
+<img src="img/5/5_7/5_7_11/2.png" width="380"/>
 
 Once ticked, press <img src="img/5/5_7/5_7_11/3.png" width="150"/> button to perform the cleanup.
 
@@ -692,4 +692,4 @@ You can download the report with the results by pressing Download Report on the 
 
 The results will be shown in the .csv file as below:
 
-<img src="img/5/5_8/9.png" width="660"/>
+<img src="img/5/5_8/9.png" width="460"/>
